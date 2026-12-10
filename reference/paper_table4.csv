@@ -1,0 +1,12 @@
+instance,piece_types,requested,hides_available,unplaced,hides_used,util0_pct,util1_pct,seconds
+Leather Test 1,54,54,12,0,6,66.6,61.4,84.5
+Leather Test 2,34,34,12,0,5,59.3,54.1,59.6
+Leather Test 3,28,39,12,0,5,59.8,49.7,47.6
+Leather Test 4,14,42,7,0,6,52.6,47.5,32.7
+Leather Test 5,58,58,12,0,10,61.4,57.7,152.2
+Leather Test 6,43,43,15,0,13,49.4,48.0,116.7
+Leather Test 7,4,280,2,22,2,80.1,75.6,11.3
+Leather Test 8,10,79,2,0,1,,66.8,7.6
+Leather Test 9,43,43,11,7,11,45.5,42.9,68.8
+Leather Test 10,18,54,10,0,4,61.5,57.2,54.1
+Leather Test 11,4,240,2,0,2,68.9,52.4,10.5

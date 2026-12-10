@@ -1,0 +1,133 @@
+{
+  "instance": "Synthetic graded leather",
+  "settings": {
+    "patterns": 3,
+    "iterations": 4,
+    "seed": 0,
+    "heuristic": "ph2",
+    "constructor": "snh2"
+  },
+  "metrics": {
+    "requested": 17,
+    "placed": 17,
+    "unplaced": 0,
+    "hides_used": 2,
+    "util1_pct": 76.92307692307692,
+    "util0_pct": 85.29411764705883
+  },
+  "solve_seconds": 0.030288599999039434,
+  "layouts": [
+    {
+      "hide": "A",
+      "placements": [
+        {
+          "piece": "panel",
+          "x": 0,
+          "y": 1,
+          "angle": 90
+        },
+        {
+          "piece": "tab",
+          "x": 3,
+          "y": 0,
+          "angle": 0
+        },
+        {
+          "piece": "panel",
+          "x": 1,
+          "y": 3,
+          "angle": 90
+        },
+        {
+          "piece": "tab",
+          "x": 5,
+          "y": 0,
+          "angle": 0
+        },
+        {
+          "piece": "tab",
+          "x": 7,
+          "y": 0,
+          "angle": 0
+        },
+        {
+          "piece": "gusset",
+          "x": 5,
+          "y": 2,
+          "angle": 270
+        },
+        {
+          "piece": "gusset",
+          "x": 7,
+          "y": 2,
+          "angle": 270
+        },
+        {
+          "piece": "gusset",
+          "x": 9,
+          "y": 1,
+          "angle": 90
+        },
+        {
+          "piece": "tab",
+          "x": 3,
+          "y": 5,
+          "angle": 0
+        },
+        {
+          "piece": "tab",
+          "x": 5,
+          "y": 5,
+          "angle": 0
+        },
+        {
+          "piece": "gusset",
+          "x": 8,
+          "y": 4,
+          "angle": 180
+        }
+      ]
+    },
+    {
+      "hide": "B",
+      "placements": [
+        {
+          "piece": "gusset",
+          "x": 0,
+          "y": 0,
+          "angle": 180
+        },
+        {
+          "piece": "tab",
+          "x": 4,
+          "y": 2,
+          "angle": 0
+        },
+        {
+          "piece": "panel",
+          "x": 5,
+          "y": 0,
+          "angle": 0
+        },
+        {
+          "piece": "tab",
+          "x": 4,
+          "y": 4,
+          "angle": 0
+        },
+        {
+          "piece": "panel",
+          "x": 6,
+          "y": 3,
+          "angle": 90
+        },
+        {
+          "piece": "tab",
+          "x": 0,
+          "y": 3,
+          "angle": 0
+        }
+      ]
+    }
+  ]
+}
