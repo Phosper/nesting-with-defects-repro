@@ -3,6 +3,7 @@ import unittest
 try:
     import cv2
     import numpy as np
+
     import leather_test1 as lt
 except ModuleNotFoundError as err:
     if err.name not in {"shapely", "numpy", "cv2"}:
@@ -72,3 +73,50 @@ class PolygonTests(unittest.TestCase):
         )
         expected = [score(t, x, y, free, 6, 4, prefix, weights) for x, y in zip(xs, ys)]
         np.testing.assert_allclose(values, expected)
+
+    def test_rotated_quality_zone_moves_with_piece(self):
+        def rectangle(w, h):
+            return {"type": "simple_polygon", "data": [(0, 0), (w, 0), (w, h), (0, h)]}
+
+        item = {
+            "id": 0,
+            "demand": 1,
+            "shape": rectangle(2, 1),
+            "zones": [{"shape": rectangle(1, 1), "quality": 1}],
+        }
+        hide = {
+            "id": 0,
+            "shape": rectangle(1, 2),
+            "zones": [{"shape": rectangle(1, 1), "quality": 1}],
+        }
+        data = {"items": [item], "bins": [hide]}
+        grade = lt.hide_grid(hide, 1, lt.pristine_grade(data))
+        rotations = {t.angle: t for t in lt.templates(data, 1)}
+        self.assertTrue(lt.valid_positions(grade, rotations[90])[0, 0])
+        self.assertFalse(lt.valid_positions(grade, rotations[270])[0, 0])
+        pose = {"item": 0, "angle": 90, "x": 0, "y": 0}
+        layouts = [{"bin": 0, "placements": [pose]}]
+        self.assertEqual(lt.replay(data, layouts)[0]["placed"], 1)
+        pose["angle"] = 270
+        with self.assertRaisesRegex(ValueError, "incompatible quality"):
+            lt.replay(data, layouts)
+
+    def test_zone_zero_cannot_cover_missing_material(self):
+        data = lt.load_input(test=8)
+        zoned = next(i for i in data["items"] if i["zones"])
+        data["items"] = [zoned]
+        t = lt.templates(data, 50)[0]
+        self.assertFalse(lt.valid_positions(np.zeros_like(t.mask), t)[0, 0])
+
+    def test_scarpa_source_and_repaired_zones(self):
+        self.assertEqual(lt.load_input(test=11)["name"], "Scarpa")
+        self.assertTrue(lt.source_url(11).endswith("/Test11/Scarpa.json"))
+        data = lt.load_input(test=10)
+        for item in data["items"]:
+            regions = list(lt.required_regions(item, 0, lt.pristine_grade(data)))
+            self.assertTrue(all(region.is_valid for _, region in regions))
+            self.assertAlmostEqual(
+                lt.shapely.union_all([g for _, g in regions]).area,
+                lt.polygon(item["shape"]).area,
+                places=5,
+            )

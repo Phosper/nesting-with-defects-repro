@@ -9,7 +9,7 @@
 | 表 2，Class I，20 件 × 10 例 | SNH1 + PH2，3 轮像素权重 | 200/200 件，69 箱，平均 6.9 | 平均 6.7 箱 |
 | 同一组输入 | SNH2 + PH2 补排 + PH3 压紧，3 轮像素权重 | 200/200 件，67 箱，平均 6.7 | 平均 6.7 箱 |
 | 自建带缺陷样例 | SNH2，多皮料 MCH | 17/17 件，使用 2 张皮料，Util₁ 为 76.92%，Util₀ 为 85.29% | 用于验证质量等级、孔洞和旋转约束 |
-| 表 4，Leather Test 1 | 真实轮廓，PH2 + SNH1 + SNCPH + MCH，网格步长 50 | 54/54 件，7 张皮料，Util₁ 55.18% | 54/54 件，6 张，Util₁ 61.4% |
+| [表 4，Leather Test 1–11](#baldacci-真实皮料) | 真实轮廓，PH2 + SNH1 + SNCPH + MCH，网格步长 50 | 8/11 组放完，共 930/966 件 | 9/11 组放完，共 937/966 件 |
 
 两种配置只在第 3 和第 8 个公开算例上得到了不同的箱数，SNH2 各少用一箱。每个布局都从原始栅格按输出位姿重新计算覆盖区域，检查边界、重叠、质量和需求。论文表 2 给出 10 例均值及其中达到最优的例数，未逐例公布箱数。本次验证范围是平均箱数和布局可行性，未认证最优解个数。[SNH1 逐例结果](results/class01_020.csv) · [SNH2 逐例结果](results/class01_020_snh2.csv) · [带缺陷样例布局](results/graded-leather.json)
 
@@ -30,7 +30,7 @@ python benchmark_class01.py --constructor snh2 --output class01_snh2.csv
 - **单张排样，第 5.1–5.2 节**。PH1 按列从左到右、列内从上到下寻找首个可行位姿。PH2 比较各列首个可行位姿。两者都按允许的不同朝向搜索。SNH1 在剩余零件类型中选得分最高的一件。SNH2 为每类零件保留起始得分最高的 8 个位姿，随后补排、交替向左上和左下压紧。PH3 从已放置的可行位姿开始，在水平、垂直和相邻朝向中严格爬升。压紧按论文的 `MaxIt=2` 循环形式执行，这里的 2 和候选数 8 均为本实现选值。同一方向重现旧布局时结束该轮压紧。
 - **多方案，第 5.3 节**。SNCPH 初始像素价值为 1，每轮给已覆盖像素减 1、未覆盖像素加 1，保留覆盖质量总和最大的方案。默认最多生成 3 个方案。在覆盖质量相同时优先件数，再按生成顺序破平。
 - **多张皮料，第 6 节**。MCH 按像素质量和初始化皮料成本与优先级，按未覆盖像素的质量和及带种子的随机数更新顺序。本实现取 `Hmax=2×最大皮料成本`，最多尝试 50 次更新以得到新顺序。默认最多试 4 种顺序，完全相同的箱体只需一种。原文允许需求未满的实验，本实现先比较未放件数，再比较已使用皮料的总成本，最后比较剩余材料质量和。
-- **基础求解器范围**。nesting.py 的输入是已离散化的小栅格，代码预枚举可行位姿。SNH3 多分辨率、任意角度旋转和从不可行起点爬升的独立 PH3 尚未实现。表 1、表 2 其余行、表 3 和表 4 的 Test 2–11 仍待验证。尚未测试论文的 512–2048 级分辨率。
+- **基础求解器范围**。nesting.py 的输入是已离散化的小栅格，代码预枚举可行位姿。SNH3 多分辨率、任意角度旋转和从不可行起点爬升的独立 PH3 尚未实现。表 1、表 2 其余行和表 3 仍待验证。尚未测试论文的 512–2048 级分辨率。
 
 ## 输入、输出与表 4
 
@@ -40,20 +40,41 @@ python benchmark_class01.py --constructor snh2 --output class01_snh2.csv
 
 ### BALDACCI 真实皮料
 
-已在 OR-Datasets 核对 Test 1–11 的需求件数和候选皮料数量，均与论文表 4 对应。上游提供 original.zip、清洗后的 JSON 坐标及 DXF。本实现按固定提交下载 Test1.json。Test 1 原始 problem.dat 列出 54 条裁片记录，JSON 有 41 条带需求量的记录，总需求仍为 54；Test 11 的 JSON 文件名为 Scarpa.json。[数据来源](https://github.com/Oscar-Oliveira/OR-Datasets/tree/e2e151cf241ab97d860f657cbfe515232e7096d7/Cutting-and-Packing/2D-Irregular/Datasets/BALDACCI) · [论文表 4 对照](reference/paper_table4.csv)
+[11 份输入 JSON](data/baldacci) · [22 组实测与论文对照 CSV](results/baldacci.csv) · [论文表 4](reference/paper_table4.csv)
+
+步长 100 放完 5/11 组，合计 871/966 件。步长 50 放完 8/11 组，合计 930/966 件。每档都从头求解，未放入的裁片照实计入缺件数。比较利用率时应同时看放入件数和用皮张数。
+
+表格每格按 **放入件数 / 用皮张数 / Util₁** 排列。点击 Test 查看输入，点击实测数字查看布局 JSON 和每轮记录，点击“图”查看排样。CSV 另列未放件数、Util₀、输入 SHA256 和文件路径。
+
+| 输入 | 需求件数 | 步长 100 | 步长 50 | 论文表 4 |
+| --- | ---: | --- | --- | --- |
+| [Test 1](data/baldacci/Test1.json) | 54 | [54 / 7 / 52.68%](results/baldacci-test1.json) · [图](results/figures/baldacci-test1.png) | [54 / 7 / 55.18%](results/baldacci-test1-step50.json) · [图](results/figures/baldacci-test1-step50.png) | 54 / 6 / 61.4% |
+| [Test 2](data/baldacci/Test2.json) | 34 | [34 / 6 / 46.77%](results/baldacci-test2.json) · [图](results/figures/baldacci-test2.png) | [34 / 5 / 52.06%](results/baldacci-test2-step50.json) · [图](results/figures/baldacci-test2-step50.png) | 34 / 5 / 54.1% |
+| [Test 3](data/baldacci/Test3.json) | 39 | [39 / 5 / 50.55%](results/baldacci-test3.json) · [图](results/figures/baldacci-test3.png) | [39 / 5 / 50.55%](results/baldacci-test3-step50.json) · [图](results/figures/baldacci-test3-step50.png) | 39 / 5 / 49.7% |
+| [Test 4](data/baldacci/Test4.json) | 42 | [42 / 6 / 48.40%](results/baldacci-test4.json) · [图](results/figures/baldacci-test4.png) | [42 / 7 / 42.74%](results/baldacci-test4-step50.json) · [图](results/figures/baldacci-test4-step50.png) | 42 / 6 / 47.5% |
+| [Test 5](data/baldacci/Test5.json) | 58 | [57 / 12 / 47.84%](results/baldacci-test5.json) · [图](results/figures/baldacci-test5.png) | [58 / 12 / 49.84%](results/baldacci-test5-step50.json) · [图](results/figures/baldacci-test5-step50.png) | 58 / 10 / 57.7% |
+| [Test 6](data/baldacci/Test6.json) | 43 | [42 / 15 / 41.38%](results/baldacci-test6.json) · [图](results/figures/baldacci-test6.png) | [43 / 15 / 43.03%](results/baldacci-test6-step50.json) · [图](results/figures/baldacci-test6-step50.png) | 43 / 13 / 48.0% |
+| [Test 7](data/baldacci/Test7.json) | 280 | [253 / 2 / 62.61%](results/baldacci-test7.json) · [图](results/figures/baldacci-test7.png) | [268 / 2 / 72.04%](results/baldacci-test7-step50.json) · [图](results/figures/baldacci-test7-step50.png) | 258 / 2 / 75.6% |
+| [Test 8](data/baldacci/Test8.json) | 79 | [71 / 2 / 29.70%](results/baldacci-test8.json) · [图](results/figures/baldacci-test8.png) | [79 / 2 / 36.45%](results/baldacci-test8-step50.json) · [图](results/figures/baldacci-test8-step50.png) | 79 / 1 / 66.8% |
+| [Test 9](data/baldacci/Test9.json) | 43 | [34 / 10 / 38.22%](results/baldacci-test9.json) · [图](results/figures/baldacci-test9.png) | [36 / 11 / 38.20%](results/baldacci-test9-step50.json) · [图](results/figures/baldacci-test9-step50.png) | 36 / 11 / 42.9% |
+| [Test 10](data/baldacci/Test10.json) | 54 | [54 / 6 / 38.16%](results/baldacci-test10.json) · [图](results/figures/baldacci-test10.png) | [54 / 5 / 45.33%](results/baldacci-test10-step50.json) · [图](results/figures/baldacci-test10-step50.png) | 54 / 4 / 57.2% |
+| [Test 11](data/baldacci/Test11.json) | 240 | [191 / 2 / 42.51%](results/baldacci-test11.json) · [图](results/figures/baldacci-test11.png) | [223 / 2 / 47.77%](results/baldacci-test11-step50.json) · [图](results/figures/baldacci-test11-step50.png) | 240 / 2 / 52.4% |
+
+#### 数据与复跑
+
+输入采用 [OR-Datasets 的 BALDACCI 清洗版 JSON](https://github.com/Oscar-Oliveira/OR-Datasets/tree/e2e151cf241ab97d860f657cbfe515232e7096d7/Cutting-and-Packing/2D-Irregular/Datasets/BALDACCI/json)，保留[上游许可](data/baldacci/LICENSE)。11 个文件均按上游 Git 对象哈希核对。Test 11 的上游文件 Scarpa.json 在本仓库命名为 Test11.json，内容不变。Test 1 的 41 条裁片记录按需求量展开后共 54 件。每组需求件数和候选皮料数均与表 4 对应。
 
 ```bash
 python -m pip install -r requirements-leather.txt
-python leather_test1.py
-python leather_test1.py --step 50 --output results/baldacci-test1-step50.json --figure results/figures/baldacci-test1-step50.png
+python leather_test1.py --test 7 --step 50
+python verify_baldacci.py
 ```
 
-| Test 1 | 放入件数 | 使用皮料 | Util₁ | Util₀ |
-| --- | ---: | ---: | ---: | ---: |
-| 网格步长 100 | 54 | 7 | 52.68% | 55.35% |
-| 网格步长 50 | 54 | 7 | 55.18% | 58.63% |
-| 论文表 4 | 54 | 6 | 61.4% | 66.6% |
+`--test` 取 1–11，默认 1。步长以原始坐标单位计，默认 100。上例重跑 Test 7 并写入对应的布局和图片。只需复核已有结果时，安装依赖后直接运行 `python verify_baldacci.py`，它会逐个回读 22 份布局，检查各项指标并重建 CSV。
 
-每步长度以输入坐标单位计。两次运行均使用 PH2/SNH1，按式 (12) 计算各列首个可行位置的评分；SNCPH 每张最多产生 3 个方案，MCH 在种子 0 下尝试 6 种顺序，以完成需求、降低已用皮料的质量加权成本为先。保存的位姿给出原始零件逆时针旋转后包围盒的左下角坐标和 JSON 皮料 ID。每次求解后，程序用连续多边形逐件重新检查边界、孔洞、质量分区、重叠和件数，按实际裁片面积及扣孔后的实际皮料面积重算两项利用率。[布局与各轮记录](results/baldacci-test1-step50.json) · [排样图](results/figures/baldacci-test1-step50.png)
+#### 求解和验收口径
 
-**口径与近似。** 当前真实数据入口针对 Test 1。皮料取完全落在材料内的网格，裁片取与其内部相交的网格。与多个皮料分区相交时取最低质量。部分孔洞与外轮廓相接或相交，按外轮廓扣除孔洞并集处理。Test 1 没有局部零件质量分区；八条记录明确给出最低质量 1，其余按需要无缺陷材料处理。未标缺陷的皮料赋值 3，高于本例的两种缺陷等级。JSON 未列允许角度，本实验取四个直角方向。两档网格独立从零开始求解，尚未接入论文的 SNH2 压紧或 SNH3 逐级细化。
+- 使用 PH2/SNH1，按式 (12) 比较各列首个可行位置。SNCPH 每张最多生成 3 个方案，MCH 以种子 0 尝试最多 6 种顺序，优先减少未放入件数，再降低质量加权成本。仅使用 0°、90°、180°、270°，真实轮廓求解尚未接入 SNH2 压紧或 SNH3 逐级细化。
+- 皮料仅取完全在材料内的网格，外轮廓扣除孔洞并集。裁片取与其内部相交的网格。皮料分区重叠处取最低质量，未标注区比该组最高缺陷等级高一级。裁片未标最低质量时，局部分区以外按需要无缺陷材料处理。
+- Test 8、10、11 的裁片分区随裁片旋转和平移，重叠处取最高要求，并遵守整件显式最低质量。Test 8 的 0 级区域仍须落在皮料内。Test 10 有 4 个自交的分区轮廓，计算时使用 Shapely 的 `make_valid` 保留有面积的部分，裁至裁片内部，输入文件不变。
+- 布局坐标是裁片逆时针旋转后包围盒的左下角，皮料和裁片均使用输入 JSON 的 ID。验收按连续多边形复核边界、孔洞、重叠、质量和需求。Util₁ 按实际裁片面积除以已用皮料扣孔后的总面积计算，Util₀ 先剔除覆盖率最低的一张。仅有一张时 Util₀ 留空。

@@ -1,9 +1,9 @@
-"""Polygon-verified PH1/PH2, SNH1, SNCPH and MCH on BALDACCI Test1."""
+"""Polygon-verified PH1/PH2, SNH1, SNCPH and MCH on BALDACCI Tests 1-11."""
 
 import argparse
+import json
 from collections import Counter
 from dataclasses import dataclass
-import json
 from math import ceil
 from pathlib import Path
 from random import Random
@@ -16,24 +16,36 @@ from shapely import Polygon
 from shapely.affinity import rotate, translate
 
 REV = "e2e151cf241ab97d860f657cbfe515232e7096d7"
-URL = (
-    f"https://raw.githubusercontent.com/Oscar-Oliveira/OR-Datasets/{REV}/"
-    "Cutting-and-Packing/2D-Irregular/Datasets/BALDACCI/json/Test1/Test1.json"
-)
-PRISTINE = 3  # Test1 has degraded zones of grades 1 and 2.
+DATA = Path(__file__).resolve().parent / "data" / "baldacci"
 
 
-def load_input(path):
+def source_url(test):
+    name = "Scarpa" if test == 11 else f"Test{test}"
+    return (
+        f"https://raw.githubusercontent.com/Oscar-Oliveira/OR-Datasets/{REV}/"
+        f"Cutting-and-Packing/2D-Irregular/Datasets/BALDACCI/json/Test{test}/{name}.json"
+    )
+
+
+def load_input(path=None, test=1):
+    path = path or DATA / f"Test{test}.json"
     if not path.is_file():
-        with urlopen(URL, timeout=45) as response:
+        with urlopen(source_url(test), timeout=45) as response:
             raw = response.read()
         json.loads(raw)
         path.parent.mkdir(parents=True, exist_ok=True)
         path.write_bytes(raw)
     data = json.loads(path.read_bytes())
-    if data["name"] != "Test1" or sum(i["demand"] for i in data["items"]) != 54:
-        raise ValueError("expected BALDACCI Test1")
+    expected = "Scarpa" if test == 11 else f"Test{test}"
+    if data["name"] != expected or (
+        test == 1 and sum(i["demand"] for i in data["items"]) != 54
+    ):
+        raise ValueError(f"expected BALDACCI {expected}")
     return data
+
+
+def pristine_grade(data):
+    return 1 + max(z["quality"] for b in data["bins"] for z in b["zones"])
 
 
 def polygon(shape):
@@ -66,13 +78,16 @@ def interiors_intersect(cells, geom):
     return shapely.relate_pattern(cells, geom, "T********")
 
 
-def hide_grid(b, step):
+def hide_grid(b, step, pristine):
     geom = polygon(b["shape"])
     cells = cell_grid(geom, step)
     shapely.prepare(geom)
-    grade = np.where(shapely.covers(geom, cells), PRISTINE, 0).astype("uint8")
+    grade = np.where(shapely.covers(geom, cells), pristine, 0).astype("uint8")
     for z in b["zones"]:
-        hit = interiors_intersect(cells, polygon(z["shape"]))
+        zone = polygon(z["shape"])
+        shapely.prepare(zone)
+        hit = shapely.intersects(zone, cells)
+        hit[hit] = interiors_intersect(cells[hit], zone)
         grade[hit] = np.minimum(grade[hit], z["quality"])
     return grade
 
@@ -81,6 +96,27 @@ def oriented(item, angle):
     geom = rotate(polygon(item["shape"]), angle, origin=(0, 0))
     x, y = geom.bounds[:2]
     return translate(geom, -x, -y)
+
+
+def required_regions(item, angle, pristine):
+    # Subregions share the part's rotation origin and bounding-box shift.
+    outline = rotate(polygon(item["shape"]), angle, origin=(0, 0))
+    x, y = outline.bounds[:2]
+    rest = outline
+    for z in item["zones"]:
+        raw = Polygon(z["shape"]["data"])
+        if not raw.is_valid:  # Four self-intersecting zone rings in Test 10.
+            raw = shapely.make_valid(raw)
+            raw = shapely.union_all([g for g in shapely.get_parts(raw) if g.area > 0])
+        region = rotate(raw, angle, origin=(0, 0)).intersection(outline)
+        rest = rest.difference(region)
+        if region.area:
+            yield (
+                max(1, z["quality"], item.get("min_quality", 1)),
+                translate(region, -x, -y),
+            )
+    if rest.area:
+        yield item.get("min_quality", pristine), translate(rest, -x, -y)
 
 
 @dataclass
@@ -93,18 +129,28 @@ class Template:
     top: np.ndarray
     cross_y: np.ndarray
     cross_x: np.ndarray
+    layers: tuple = ()
 
 
 def templates(data, step):
+    pristine = pristine_grade(data)
     result = []
     for item in data["items"]:
-        if item["zones"]:
-            raise ValueError(
-                "this Test1 implementation expects uniform item requirements"
-            )
         for angle in (0, 90, 180, 270):
             geom = oriented(item, angle)
-            mask = interiors_intersect(cell_grid(geom, step), geom).astype("uint8")
+            cells = cell_grid(geom, step)
+            mask = interiors_intersect(cells, geom).astype("uint8")
+            layers = ()
+            if item["zones"]:
+                required = np.zeros_like(mask)
+                for quality, region in required_regions(item, angle, pristine):
+                    hit = interiors_intersect(cells, region)
+                    required[hit] = np.maximum(required[hit], quality)
+                layers = tuple(
+                    (int(q), (required == q).astype("uint8"))
+                    for q in np.unique(required)
+                    if q > 1
+                )
             # Rows increase in world y. The top edge is the last occupied row.
             top = len(mask) - 1 - mask[::-1].argmax(axis=0)
             left = mask.argmax(axis=1)
@@ -114,12 +160,13 @@ def templates(data, step):
                 Template(
                     item["id"],
                     angle,
-                    item.get("min_quality", PRISTINE),
+                    1 if item["zones"] else item.get("min_quality", pristine),
                     mask,
                     left,
                     top,
                     cross_y,
                     cross_x,
+                    layers,
                 )
             )
     return result
@@ -216,13 +263,21 @@ def pattern(grade, available, demand, weights, heuristic):
     return layout, occupied.astype(bool)
 
 
+def valid_positions(grade, t):
+    valid = feasible_map(grade < t.quality, t.mask)
+    for quality, mask in t.layers:
+        valid &= feasible_map(grade < quality, mask)
+    return valid
+
+
 def solve(data, step, rounds, heuristic, iterations):
+    pristine = pristine_grade(data)
     shapes = templates(data, step)
     bins = []
     for b in data["bins"]:
-        grade = hide_grid(b, step)
+        grade = hide_grid(b, step, pristine)
         available = [
-            (t, feasible_map(grade < t.quality, t.mask))
+            (t, valid_positions(grade, t))
             for t in shapes
             if all(side <= limit for side, limit in zip(t.mask.shape, grade.shape))
         ]
@@ -240,12 +295,12 @@ def solve(data, step, rounds, heuristic, iterations):
             data, bins, order, rounds, heuristic, step
         )
         trials.append(
-            dict(
-                order=[bins[j][0]["id"] for j in order],
-                hides=len(layouts),
-                unplaced=left,
-                raster_cost=cost,
-            )
+            {
+                "order": [bins[j][0]["id"] for j in order],
+                "hides": len(layouts),
+                "unplaced": left,
+                "raster_cost": cost,
+            }
         )
         key = (left, cost, sum(waste))
         if best_key is None or key < best_key:
@@ -287,13 +342,13 @@ def pass_in_order(data, bins, order, rounds, heuristic, step):
             waste[j] -= best_key[0]
             x0, y0 = polygon(b["shape"]).bounds[:2]
             layouts.append(
-                dict(
-                    bin=b["id"],
-                    placements=[
-                        dict(item=i, angle=a, x=x0 + x * step, y=y0 + y * step)
+                {
+                    "bin": b["id"],
+                    "placements": [
+                        {"item": i, "angle": a, "x": x0 + x * step, "y": y0 + y * step}
                         for i, a, x, y in best
                     ],
-                )
+                }
             )
             demand.subtract(i for i, _, _, _ in best)
         if not any(demand.values()):
@@ -302,6 +357,7 @@ def pass_in_order(data, bins, order, rounds, heuristic, step):
 
 
 def replay(data, layouts):
+    pristine = pristine_grade(data)
     bins = {b["id"]: b for b in data["bins"]}
     items = {i["id"]: i for i in data["items"]}
     used, counts, areas, geometries = set(), Counter(), [], []
@@ -323,12 +379,13 @@ def replay(data, layouts):
                 piece.relate_pattern(q, "T********") for q in parts
             ):
                 raise ValueError("piece crosses boundary, hole, or another piece")
-            if any(
-                q < item.get("min_quality", PRISTINE)
-                and piece.relate_pattern(zone, "T********")
-                for q, zone in zones
-            ):
-                raise ValueError("incompatible quality")
+            for quality, region in required_regions(item, p["angle"], pristine):
+                area = translate(region, p["x"], p["y"])
+                if any(
+                    q < quality and area.relate_pattern(zone, "T********")
+                    for q, zone in zones
+                ):
+                    raise ValueError("incompatible quality")
             counts[item["id"]] += 1
             if counts[item["id"]] > item["demand"]:
                 raise ValueError("excess demand")
@@ -343,21 +400,21 @@ def replay(data, layouts):
 
     areas.sort(key=lambda ab: ab[0] / ab[1])
     return (
-        dict(
-            placed=counts.total(),
-            requested=sum(i["demand"] for i in items.values()),
-            hides=len(used),
-            util1_pct=utilization(areas),
-            util0_pct=utilization(areas[1:]),
-        ),
+        {
+            "placed": counts.total(),
+            "requested": sum(i["demand"] for i in items.values()),
+            "hides": len(used),
+            "util1_pct": utilization(areas),
+            "util0_pct": utilization(areas[1:]),
+        },
         geometries,
     )
 
 
-def draw(path, geometries, metrics):
+def draw(path, geometries, metrics, test=1):
     import matplotlib.pyplot as plt
-    from shapely.plotting import plot_polygon
     from matplotlib.patches import Patch
+    from shapely.plotting import plot_polygon
 
     fig, axes = plt.subplots(
         ceil(len(geometries) / 3),
@@ -388,7 +445,7 @@ def draw(path, geometries, metrics):
             f"Hide ID {hid}    /    {len(parts)} pieces", loc="left", fontsize=11
         )
     fig.suptitle(
-        f"BALDACCI Test 1    |    {metrics['placed']}/54 pieces on {metrics['hides']} hides",
+        f"BALDACCI Test {test}    |    {metrics['placed']}/{metrics['requested']} pieces on {metrics['hides']} hides",
         x=0.05,
         ha="left",
         fontsize=18,
@@ -410,40 +467,40 @@ def draw(path, geometries, metrics):
 
 if __name__ == "__main__":
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument(
-        "--input", type=Path, default=Path(".cache/baldacci/Test1.json")
-    )
+    parser.add_argument("--test", type=int, choices=range(1, 12), default=1)
+    parser.add_argument("--input", type=Path)
     parser.add_argument("--step", type=int, default=100)
     parser.add_argument("--heuristic", choices=("ph1", "ph2"), default="ph2")
     parser.add_argument("--patterns", type=int, default=3)
     parser.add_argument("--iterations", type=int, default=6)
-    parser.add_argument(
-        "--output", type=Path, default=Path("results/baldacci-test1.json")
-    )
-    parser.add_argument(
-        "--figure", type=Path, default=Path("results/figures/baldacci-test1.png")
-    )
+    parser.add_argument("--output", type=Path)
+    parser.add_argument("--figure", type=Path)
     args = parser.parse_args()
     if min(args.step, args.patterns, args.iterations) < 1:
         parser.error("positive step and pattern count required")
-    data = load_input(args.input)
+    stem = f"baldacci-test{args.test}" + (
+        f"-step{args.step}" if args.step != 100 else ""
+    )
+    args.output = args.output or Path(f"results/{stem}.json")
+    args.figure = args.figure or Path(f"results/figures/{stem}.png")
+    data = load_input(args.input, args.test)
     layouts, trials = solve(
         data, args.step, args.patterns, args.heuristic, args.iterations
     )
     metrics, geoms = replay(data, layouts)
-    report = dict(
-        source=URL,
-        step=args.step,
-        patterns=args.patterns,
-        heuristic=args.heuristic,
-        iterations=args.iterations,
-        seed=0,
-        trials=trials,
-        metrics=metrics,
-        layouts=layouts,
-    )
+    report = {
+        "source": source_url(args.test),
+        "step": args.step,
+        "patterns": args.patterns,
+        "heuristic": args.heuristic,
+        "iterations": args.iterations,
+        "seed": 0,
+        "trials": trials,
+        "metrics": metrics,
+        "layouts": layouts,
+    }
     args.output.parent.mkdir(parents=True, exist_ok=True)
     args.output.write_text(json.dumps(report, indent=2) + "\n", encoding="utf8")
     args.figure.parent.mkdir(parents=True, exist_ok=True)
-    draw(args.figure, geoms, metrics)
+    draw(args.figure, geoms, metrics, args.test)
     print(metrics)
