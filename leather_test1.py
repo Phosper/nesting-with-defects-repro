@@ -356,7 +356,7 @@ def pass_in_order(data, bins, order, rounds, heuristic, step):
     return layouts, waste, cost, demand.total()
 
 
-def replay(data, layouts):
+def replay(data, layouts, allowed_angles=(0, 90, 180, 270)):
     pristine = pristine_grade(data)
     bins = {b["id"]: b for b in data["bins"]}
     items = {i["id"]: i for i in data["items"]}
@@ -372,7 +372,7 @@ def replay(data, layouts):
         parts = []
         for p in row["placements"]:
             item = items[p["item"]]
-            if p["angle"] not in (0, 90, 180, 270):
+            if p["angle"] not in allowed_angles:
                 raise ValueError("unexpected rotation")
             piece = translate(oriented(item, p["angle"]), p["x"], p["y"])
             if not hide.covers(piece) or any(

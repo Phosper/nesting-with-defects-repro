@@ -1,0 +1,5027 @@
+{
+ "test": 2,
+ "source": "https://raw.githubusercontent.com/Oscar-Oliveira/OR-Datasets/e2e151cf241ab97d860f657cbfe515232e7096d7/Cutting-and-Packing/2D-Irregular/Datasets/BALDACCI/json/Test2/Test2.json",
+ "input_sha256": "18a25f88ad9998e152638874cdb964b75dce40248c5c9a34af5e56310a062bfd",
+ "config": {
+  "levels": [
+   512,
+   1024,
+   2048
+  ],
+  "heuristics": [
+   2,
+   1,
+   3
+  ],
+  "initial": 1,
+  "iterations": 6,
+  "maxit": 2,
+  "k": 8,
+  "seed": 0,
+  "angles": [
+   0,
+   90,
+   180,
+   270
+  ]
+ },
+ "steps": [
+  20.740234375,
+  10.3701171875,
+  5.18505859375
+ ],
+ "solver_seconds": 37.797,
+ "winner": 0,
+ "metrics": {
+  "placed": 34,
+  "requested": 34,
+  "hides": 5,
+  "util1_pct": 52.05533073805845,
+  "util0_pct": 57.33340089952925
+ },
+ "layouts": [
+  {
+   "bin": 2,
+   "placements": [
+    {
+     "item": 22,
+     "angle": 0,
+     "x": 2188.0947265625,
+     "y": 4142.86181640625
+    },
+    {
+     "item": 18,
+     "angle": 0,
+     "x": 871.08984375,
+     "y": 1135.52783203125
+    },
+    {
+     "item": 8,
+     "angle": 90,
+     "x": 6040.59326171875,
+     "y": 2722.15576171875
+    },
+    {
+     "item": 1,
+     "angle": 0,
+     "x": 7388.70849609375,
+     "y": 4630.25732421875
+    },
+    {
+     "item": 1,
+     "angle": 0,
+     "x": 7305.74755859375,
+     "y": 1799.21533203125
+    },
+    {
+     "item": 5,
+     "angle": 270,
+     "x": 2706.6005859375,
+     "y": 7450.92919921875
+    }
+   ]
+  },
+  {
+   "bin": 6,
+   "placements": [
+    {
+     "item": 21,
+     "angle": 90,
+     "x": 316.28857421875,
+     "y": 3494.7294921875
+    },
+    {
+     "item": 17,
+     "angle": 180,
+     "x": 1011.08642578125,
+     "y": 3038.4443359375
+    },
+    {
+     "item": 10,
+     "angle": 0,
+     "x": 1249.59912109375,
+     "y": 2224.39013671875
+    },
+    {
+     "item": 7,
+     "angle": 0,
+     "x": 2649.56494140625,
+     "y": 6056.1484375
+    },
+    {
+     "item": 9,
+     "angle": 270,
+     "x": 6553.9140625,
+     "y": 3308.0673828125
+    },
+    {
+     "item": 3,
+     "angle": 180,
+     "x": 4479.890625,
+     "y": 2006.61767578125
+    },
+    {
+     "item": 11,
+     "angle": 0,
+     "x": 4205.08251953125,
+     "y": 1446.63134765625
+    },
+    {
+     "item": 0,
+     "angle": 270,
+     "x": 8622.75244140625,
+     "y": 1757.73486328125
+    }
+   ]
+  },
+  {
+   "bin": 11,
+   "placements": [
+    {
+     "item": 0,
+     "angle": 90,
+     "x": 248.8828125,
+     "y": 2654.75
+    },
+    {
+     "item": 11,
+     "angle": 90,
+     "x": 1301.44970703125,
+     "y": 2649.56494140625
+    },
+    {
+     "item": 12,
+     "angle": 270,
+     "x": 1861.43603515625,
+     "y": 1654.03369140625
+    },
+    {
+     "item": 12,
+     "angle": 90,
+     "x": 2364.38671875,
+     "y": 2177.724609375
+    },
+    {
+     "item": 0,
+     "angle": 90,
+     "x": 2991.77880859375,
+     "y": 4179.1572265625
+    },
+    {
+     "item": 0,
+     "angle": 90,
+     "x": 2924.373046875,
+     "y": 1840.69580078125
+    },
+    {
+     "item": 2,
+     "angle": 270,
+     "x": 3753.982421875,
+     "y": 4500.630859375
+    },
+    {
+     "item": 3,
+     "angle": 270,
+     "x": 3976.93994140625,
+     "y": 694.7978515625
+    },
+    {
+     "item": 2,
+     "angle": 270,
+     "x": 4936.17578125,
+     "y": 4873.955078125
+    },
+    {
+     "item": 13,
+     "angle": 270,
+     "x": 5008.7666015625,
+     "y": 2167.3544921875
+    },
+    {
+     "item": 4,
+     "angle": 90,
+     "x": 8430.9052734375,
+     "y": 4365.8193359375
+    }
+   ]
+  },
+  {
+   "bin": 7,
+   "placements": [
+    {
+     "item": 14,
+     "angle": 180,
+     "x": 368.13916015625,
+     "y": 4910.25048828125
+    },
+    {
+     "item": 19,
+     "angle": 0,
+     "x": 3868.0537109375,
+     "y": 5848.74609375
+    },
+    {
+     "item": 20,
+     "angle": 0,
+     "x": 3717.68701171875,
+     "y": 4272.48828125
+    },
+    {
+     "item": 6,
+     "angle": 180,
+     "x": 1156.26806640625,
+     "y": 3121.4052734375
+    },
+    {
+     "item": 4,
+     "angle": 270,
+     "x": 8264.9833984375,
+     "y": 3671.021484375
+    }
+   ]
+  },
+  {
+   "bin": 3,
+   "placements": [
+    {
+     "item": 4,
+     "angle": 90,
+     "x": 985.1611328125,
+     "y": 2872.5224609375
+    },
+    {
+     "item": 4,
+     "angle": 270,
+     "x": 2063.6533203125,
+     "y": 2872.5224609375
+    },
+    {
+     "item": 15,
+     "angle": 180,
+     "x": 2934.7431640625,
+     "y": 3888.7939453125
+    },
+    {
+     "item": 16,
+     "angle": 0,
+     "x": 1747.36474609375,
+     "y": 1825.140625
+    }
+   ]
+  }
+ ],
+ "trials": [
+  {
+   "order": [
+    2,
+    6,
+    11,
+    7,
+    3,
+    8,
+    9,
+    1,
+    10,
+    0,
+    5,
+    4
+   ],
+   "unplaced": 0,
+   "raster_cost": 34989014,
+   "unused_quality": 58774516,
+   "hides": 5,
+   "history": [
+    {
+     "bin": 2,
+     "winner": 0,
+     "patterns": [
+      {
+       "ph": 2,
+       "covered_quality": 4642932,
+       "stages": [
+        {
+         "level": 512,
+         "inherited": 0,
+         "placed": 6,
+         "climbs": 0,
+         "moves": 0,
+         "inserted": 6,
+         "shortlist_inserted": 0,
+         "top_passes": 0,
+         "bottom_passes": 0,
+         "cycles": 0
+        },
+        {
+         "level": 1024,
+         "inherited": 6,
+         "placed": 6,
+         "climbs": 48,
+         "moves": 50,
+         "inserted": 0,
+         "shortlist_inserted": 0,
+         "top_passes": 5,
+         "bottom_passes": 3,
+         "cycles": 0
+        },
+        {
+         "level": 2048,
+         "inherited": 6,
+         "placed": 6,
+         "climbs": 42,
+         "moves": 39,
+         "inserted": 0,
+         "shortlist_inserted": 0,
+         "top_passes": 4,
+         "bottom_passes": 3,
+         "cycles": 0
+        }
+       ]
+      },
+      {
+       "ph": 1,
+       "covered_quality": 4113735,
+       "stages": [
+        {
+         "level": 512,
+         "inherited": 0,
+         "placed": 10,
+         "climbs": 0,
+         "moves": 0,
+         "inserted": 10,
+         "shortlist_inserted": 0,
+         "top_passes": 0,
+         "bottom_passes": 0,
+         "cycles": 0
+        },
+        {
+         "level": 1024,
+         "inherited": 10,
+         "placed": 10,
+         "climbs": 70,
+         "moves": 97,
+         "inserted": 0,
+         "shortlist_inserted": 0,
+         "top_passes": 4,
+         "bottom_passes": 3,
+         "cycles": 0
+        },
+        {
+         "level": 2048,
+         "inherited": 10,
+         "placed": 10,
+         "climbs": 70,
+         "moves": 90,
+         "inserted": 0,
+         "shortlist_inserted": 0,
+         "top_passes": 4,
+         "bottom_passes": 3,
+         "cycles": 0
+        }
+       ]
+      },
+      {
+       "ph": 3,
+       "covered_quality": 3936741,
+       "stages": [
+        {
+         "level": 512,
+         "inherited": 0,
+         "placed": 13,
+         "climbs": 848,
+         "moves": 2043,
+         "inserted": 13,
+         "shortlist_inserted": 0,
+         "top_passes": 0,
+         "bottom_passes": 0,
+         "cycles": 0
+        },
+        {
+         "level": 1024,
+         "inherited": 13,
+         "placed": 13,
+         "climbs": 104,
+         "moves": 153,
+         "inserted": 0,
+         "shortlist_inserted": 0,
+         "top_passes": 5,
+         "bottom_passes": 3,
+         "cycles": 0
+        },
+        {
+         "level": 2048,
+         "inherited": 13,
+         "placed": 13,
+         "climbs": 117,
+         "moves": 60,
+         "inserted": 0,
+         "shortlist_inserted": 0,
+         "top_passes": 6,
+         "bottom_passes": 3,
+         "cycles": 0
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "bin": 6,
+     "winner": 0,
+     "patterns": [
+      {
+       "ph": 2,
+       "covered_quality": 4559976,
+       "stages": [
+        {
+         "level": 512,
+         "inherited": 0,
+         "placed": 7,
+         "climbs": 0,
+         "moves": 0,
+         "inserted": 7,
+         "shortlist_inserted": 0,
+         "top_passes": 0,
+         "bottom_passes": 0,
+         "cycles": 0
+        },
+        {
+         "level": 1024,
+         "inherited": 7,
+         "placed": 7,
+         "climbs": 49,
+         "moves": 28,
+         "inserted": 0,
+         "shortlist_inserted": 0,
+         "top_passes": 4,
+         "bottom_passes": 3,
+         "cycles": 0
+        },
+        {
+         "level": 2048,
+         "inherited": 7,
+         "placed": 8,
+         "climbs": 62,
+         "moves": 86,
+         "inserted": 1,
+         "shortlist_inserted": 0,
+         "top_passes": 5,
+         "bottom_passes": 3,
+         "cycles": 0
+        }
+       ]
+      },
+      {
+       "ph": 1,
+       "covered_quality": 4230693,
+       "stages": [
+        {
+         "level": 512,
+         "inherited": 0,
+         "placed": 11,
+         "climbs": 0,
+         "moves": 0,
+         "inserted": 11,
+         "shortlist_inserted": 0,
+         "top_passes": 0,
+         "bottom_passes": 0,
+         "cycles": 0
+        },
+        {
+         "level": 1024,
+         "inherited": 11,
+         "placed": 11,
+         "climbs": 88,
+         "moves": 133,
+         "inserted": 0,
+         "shortlist_inserted": 0,
+         "top_passes": 4,
+         "bottom_passes": 4,
+         "cycles": 0
+        },
+        {
+         "level": 2048,
+         "inherited": 11,
+         "placed": 11,
+         "climbs": 77,
+         "moves": 232,
+         "inserted": 0,
+         "shortlist_inserted": 0,
+         "top_passes": 4,
+         "bottom_passes": 3,
+         "cycles": 0
+        }
+       ]
+      },
+      {
+       "ph": 3,
+       "covered_quality": 4303227,
+       "stages": [
+        {
+         "level": 512,
+         "inherited": 0,
+         "placed": 14,
+         "climbs": 696,
+         "moves": 979,
+         "inserted": 14,
+         "shortlist_inserted": 0,
+         "top_passes": 0,
+         "bottom_passes": 0,
+         "cycles": 0
+        },
+        {
+         "level": 1024,
+         "inherited": 14,
+         "placed": 14,
+         "climbs": 98,
+         "moves": 477,
+         "inserted": 0,
+         "shortlist_inserted": 0,
+         "top_passes": 4,
+         "bottom_passes": 3,
+         "cycles": 0
+        },
+        {
+         "level": 2048,
+         "inherited": 14,
+         "placed": 14,
+         "climbs": 98,
+         "moves": 578,
+         "inserted": 0,
+         "shortlist_inserted": 0,
+         "top_passes": 4,
+         "bottom_passes": 3,
+         "cycles": 0
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "bin": 11,
+     "winner": 2,
+     "patterns": [
+      {
+       "ph": 2,
+       "covered_quality": 4011846,
+       "stages": [
+        {
+         "level": 512,
+         "inherited": 0,
+         "placed": 7,
+         "climbs": 0,
+         "moves": 0,
+         "inserted": 7,
+         "shortlist_inserted": 0,
+         "top_passes": 0,
+         "bottom_passes": 0,
+         "cycles": 0
+        },
+        {
+         "level": 1024,
+         "inherited": 7,
+         "placed": 7,
+         "climbs": 49,
+         "moves": 148,
+         "inserted": 0,
+         "shortlist_inserted": 0,
+         "top_passes": 5,
+         "bottom_passes": 2,
+         "cycles": 0
+        },
+        {
+         "level": 2048,
+         "inherited": 7,
+         "placed": 7,
+         "climbs": 42,
+         "moves": 265,
+         "inserted": 0,
+         "shortlist_inserted": 0,
+         "top_passes": 4,
+         "bottom_passes": 2,
+         "cycles": 0
+        }
+       ]
+      },
+      {
+       "ph": 1,
+       "covered_quality": 3622809,
+       "stages": [
+        {
+         "level": 512,
+         "inherited": 0,
+         "placed": 9,
+         "climbs": 0,
+         "moves": 0,
+         "inserted": 9,
+         "shortlist_inserted": 0,
+         "top_passes": 0,
+         "bottom_passes": 0,
+         "cycles": 0
+        },
+        {
+         "level": 1024,
+         "inherited": 9,
+         "placed": 9,
+         "climbs": 54,
+         "moves": 123,
+         "inserted": 0,
+         "shortlist_inserted": 0,
+         "top_passes": 4,
+         "bottom_passes": 2,
+         "cycles": 0
+        },
+        {
+         "level": 2048,
+         "inherited": 9,
+         "placed": 9,
+         "climbs": 54,
+         "moves": 127,
+         "inserted": 0,
+         "shortlist_inserted": 0,
+         "top_passes": 4,
+         "bottom_passes": 2,
+         "cycles": 0
+        }
+       ]
+      },
+      {
+       "ph": 3,
+       "covered_quality": 4119219,
+       "stages": [
+        {
+         "level": 512,
+         "inherited": 0,
+         "placed": 11,
+         "climbs": 395,
+         "moves": 821,
+         "inserted": 11,
+         "shortlist_inserted": 0,
+         "top_passes": 0,
+         "bottom_passes": 0,
+         "cycles": 0
+        },
+        {
+         "level": 1024,
+         "inherited": 11,
+         "placed": 11,
+         "climbs": 66,
+         "moves": 104,
+         "inserted": 0,
+         "shortlist_inserted": 0,
+         "top_passes": 4,
+         "bottom_passes": 2,
+         "cycles": 0
+        },
+        {
+         "level": 2048,
+         "inherited": 11,
+         "placed": 11,
+         "climbs": 88,
+         "moves": 217,
+         "inserted": 0,
+         "shortlist_inserted": 0,
+         "top_passes": 5,
+         "bottom_passes": 3,
+         "cycles": 0
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "bin": 7,
+     "winner": 0,
+     "patterns": [
+      {
+       "ph": 2,
+       "covered_quality": 3381474,
+       "stages": [
+        {
+         "level": 512,
+         "inherited": 0,
+         "placed": 5,
+         "climbs": 0,
+         "moves": 0,
+         "inserted": 5,
+         "shortlist_inserted": 0,
+         "top_passes": 0,
+         "bottom_passes": 0,
+         "cycles": 0
+        },
+        {
+         "level": 1024,
+         "inherited": 5,
+         "placed": 5,
+         "climbs": 30,
+         "moves": 152,
+         "inserted": 0,
+         "shortlist_inserted": 0,
+         "top_passes": 4,
+         "bottom_passes": 2,
+         "cycles": 0
+        },
+        {
+         "level": 2048,
+         "inherited": 5,
+         "placed": 5,
+         "climbs": 30,
+         "moves": 234,
+         "inserted": 0,
+         "shortlist_inserted": 0,
+         "top_passes": 4,
+         "bottom_passes": 2,
+         "cycles": 0
+        }
+       ]
+      },
+      {
+       "ph": 1,
+       "covered_quality": 2658273,
+       "stages": [
+        {
+         "level": 512,
+         "inherited": 0,
+         "placed": 5,
+         "climbs": 0,
+         "moves": 0,
+         "inserted": 5,
+         "shortlist_inserted": 0,
+         "top_passes": 0,
+         "bottom_passes": 0,
+         "cycles": 0
+        },
+        {
+         "level": 1024,
+         "inherited": 5,
+         "placed": 5,
+         "climbs": 30,
+         "moves": 73,
+         "inserted": 0,
+         "shortlist_inserted": 0,
+         "top_passes": 4,
+         "bottom_passes": 2,
+         "cycles": 0
+        },
+        {
+         "level": 2048,
+         "inherited": 5,
+         "placed": 5,
+         "climbs": 30,
+         "moves": 123,
+         "inserted": 0,
+         "shortlist_inserted": 0,
+         "top_passes": 4,
+         "bottom_passes": 2,
+         "cycles": 0
+        }
+       ]
+      },
+      {
+       "ph": 3,
+       "covered_quality": 2784690,
+       "stages": [
+        {
+         "level": 512,
+         "inherited": 0,
+         "placed": 5,
+         "climbs": 106,
+         "moves": 395,
+         "inserted": 5,
+         "shortlist_inserted": 0,
+         "top_passes": 0,
+         "bottom_passes": 0,
+         "cycles": 0
+        },
+        {
+         "level": 1024,
+         "inherited": 5,
+         "placed": 5,
+         "climbs": 30,
+         "moves": 29,
+         "inserted": 0,
+         "shortlist_inserted": 0,
+         "top_passes": 4,
+         "bottom_passes": 2,
+         "cycles": 0
+        },
+        {
+         "level": 2048,
+         "inherited": 5,
+         "placed": 5,
+         "climbs": 30,
+         "moves": 44,
+         "inserted": 0,
+         "shortlist_inserted": 0,
+         "top_passes": 4,
+         "bottom_passes": 2,
+         "cycles": 0
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "bin": 3,
+     "winner": 2,
+     "patterns": [
+      {
+       "ph": 2,
+       "covered_quality": 2092128,
+       "stages": [
+        {
+         "level": 512,
+         "inherited": 0,
+         "placed": 4,
+         "climbs": 0,
+         "moves": 0,
+         "inserted": 4,
+         "shortlist_inserted": 0,
+         "top_passes": 0,
+         "bottom_passes": 0,
+         "cycles": 0
+        },
+        {
+         "level": 1024,
+         "inherited": 4,
+         "placed": 4,
+         "climbs": 16,
+         "moves": 6,
+         "inserted": 0,
+         "shortlist_inserted": 0,
+         "top_passes": 3,
+         "bottom_passes": 1,
+         "cycles": 0
+        },
+        {
+         "level": 2048,
+         "inherited": 4,
+         "placed": 4,
+         "climbs": 16,
+         "moves": 13,
+         "inserted": 0,
+         "shortlist_inserted": 0,
+         "top_passes": 3,
+         "bottom_passes": 1,
+         "cycles": 0
+        }
+       ]
+      },
+      {
+       "ph": 1,
+       "covered_quality": 2092281,
+       "stages": [
+        {
+         "level": 512,
+         "inherited": 0,
+         "placed": 4,
+         "climbs": 0,
+         "moves": 0,
+         "inserted": 4,
+         "shortlist_inserted": 0,
+         "top_passes": 0,
+         "bottom_passes": 0,
+         "cycles": 0
+        },
+        {
+         "level": 1024,
+         "inherited": 4,
+         "placed": 4,
+         "climbs": 24,
+         "moves": 96,
+         "inserted": 0,
+         "shortlist_inserted": 0,
+         "top_passes": 4,
+         "bottom_passes": 2,
+         "cycles": 0
+        },
+        {
+         "level": 2048,
+         "inherited": 4,
+         "placed": 4,
+         "climbs": 24,
+         "moves": 97,
+         "inserted": 0,
+         "shortlist_inserted": 0,
+         "top_passes": 4,
+         "bottom_passes": 2,
+         "cycles": 0
+        }
+       ]
+      },
+      {
+       "ph": 3,
+       "covered_quality": 2093025,
+       "stages": [
+        {
+         "level": 512,
+         "inherited": 0,
+         "placed": 4,
+         "climbs": 35,
+         "moves": 238,
+         "inserted": 4,
+         "shortlist_inserted": 0,
+         "top_passes": 0,
+         "bottom_passes": 0,
+         "cycles": 0
+        },
+        {
+         "level": 1024,
+         "inherited": 4,
+         "placed": 4,
+         "climbs": 24,
+         "moves": 22,
+         "inserted": 0,
+         "shortlist_inserted": 0,
+         "top_passes": 4,
+         "bottom_passes": 2,
+         "cycles": 0
+        },
+        {
+         "level": 2048,
+         "inherited": 4,
+         "placed": 4,
+         "climbs": 24,
+         "moves": 21,
+         "inserted": 0,
+         "shortlist_inserted": 0,
+         "top_passes": 4,
+         "bottom_passes": 2,
+         "cycles": 0
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "order": [
+    10,
+    1,
+    9,
+    0,
+    8,
+    6,
+    11,
+    2,
+    4,
+    3,
+    7,
+    5
+   ],
+   "unplaced": 0,
+   "raster_cost": 38757421,
+   "unused_quality": 58774606,
+   "hides": 6,
+   "history": [
+    {
+     "bin": 10,
+     "winner": 0,
+     "patterns": [
+      {
+       "ph": 2,
+       "covered_quality": 4053384,
+       "stages": [
+        {
+         "level": 512,
+         "inherited": 0,
+         "placed": 7,
+         "climbs": 0,
+         "moves": 0,
+         "inserted": 7,
+         "shortlist_inserted": 0,
+         "top_passes": 0,
+         "bottom_passes": 0,
+         "cycles": 0
+        },
+        {
+         "level": 1024,
+         "inherited": 7,
+         "placed": 8,
+         "climbs": 56,
+         "moves": 92,
+         "inserted": 1,
+         "shortlist_inserted": 0,
+         "top_passes": 4,
+         "bottom_passes": 3,
+         "cycles": 0
+        },
+        {
+         "level": 2048,
+         "inherited": 8,
+         "placed": 8,
+         "climbs": 56,
+         "moves": 114,
+         "inserted": 0,
+         "shortlist_inserted": 0,
+         "top_passes": 4,
+         "bottom_passes": 3,
+         "cycles": 0
+        }
+       ]
+      },
+      {
+       "ph": 1,
+       "covered_quality": 3808620,
+       "stages": [
+        {
+         "level": 512,
+         "inherited": 0,
+         "placed": 11,
+         "climbs": 0,
+         "moves": 0,
+         "inserted": 11,
+         "shortlist_inserted": 0,
+         "top_passes": 0,
+         "bottom_passes": 0,
+         "cycles": 0
+        },
+        {
+         "level": 1024,
+         "inherited": 11,
+         "placed": 11,
+         "climbs": 88,
+         "moves": 229,
+         "inserted": 0,
+         "shortlist_inserted": 0,
+         "top_passes": 5,
+         "bottom_passes": 3,
+         "cycles": 0
+        },
+        {
+         "level": 2048,
+         "inherited": 11,
+         "placed": 11,
+         "climbs": 66,
+         "moves": 282,
+         "inserted": 0,
+         "shortlist_inserted": 0,
+         "top_passes": 4,
+         "bottom_passes": 2,
+         "cycles": 0
+        }
+       ]
+      },
+      {
+       "ph": 3,
+       "covered_quality": 3673197,
+       "stages": [
+        {
+         "level": 512,
+         "inherited": 0,
+         "placed": 12,
+         "climbs": 742,
+         "moves": 1487,
+         "inserted": 12,
+         "shortlist_inserted": 0,
+         "top_passes": 0,
+         "bottom_passes": 0,
+         "cycles": 0
+        },
+        {
+         "level": 1024,
+         "inherited": 12,
+         "placed": 12,
+         "climbs": 72,
+         "moves": 165,
+         "inserted": 0,
+         "shortlist_inserted": 0,
+         "top_passes": 4,
+         "bottom_passes": 2,
+         "cycles": 0
+        },
+        {
+         "level": 2048,
+         "inherited": 12,
+         "placed": 12,
+         "climbs": 72,
+         "moves": 299,
+         "inserted": 0,
+         "shortlist_inserted": 0,
+         "top_passes": 4,
+         "bottom_passes": 2,
+         "cycles": 0
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "bin": 1,
+     "winner": 0,
+     "patterns": [
+      {
+       "ph": 2,
+       "covered_quality": 4109952,
+       "stages": [
+        {
+         "level": 512,
+         "inherited": 0,
+         "placed": 6,
+         "climbs": 0,
+         "moves": 0,
+         "inserted": 6,
+         "shortlist_inserted": 0,
+         "top_passes": 0,
+         "bottom_passes": 0,
+         "cycles": 0
+        },
+        {
+         "level": 1024,
+         "inherited": 6,
+         "placed": 6,
+         "climbs": 36,
+         "moves": 326,
+         "inserted": 0,
+         "shortlist_inserted": 0,
+         "top_passes": 4,
+         "bottom_passes": 2,
+         "cycles": 0
+        },
+        {
+         "level": 2048,
+         "inherited": 6,
+         "placed": 6,
+         "climbs": 54,
+         "moves": 733,
+         "inserted": 0,
+         "shortlist_inserted": 0,
+         "top_passes": 6,
+         "bottom_passes": 3,
+         "cycles": 0
+        }
+       ]
+      },
+      {
+       "ph": 1,
+       "covered_quality": 3413979,
+       "stages": [
+        {
+         "level": 512,
+         "inherited": 0,
+         "placed": 9,
+         "climbs": 0,
+         "moves": 0,
+         "inserted": 9,
+         "shortlist_inserted": 0,
+         "top_passes": 0,
+         "bottom_passes": 0,
+         "cycles": 0
+        },
+        {
+         "level": 1024,
+         "inherited": 9,
+         "placed": 9,
+         "climbs": 63,
+         "moves": 170,
+         "inserted": 0,
+         "shortlist_inserted": 0,
+         "top_passes": 5,
+         "bottom_passes": 2,
+         "cycles": 0
+        },
+        {
+         "level": 2048,
+         "inherited": 9,
+         "placed": 9,
+         "climbs": 72,
+         "moves": 359,
+         "inserted": 0,
+         "shortlist_inserted": 0,
+         "top_passes": 6,
+         "bottom_passes": 2,
+         "cycles": 0
+        }
+       ]
+      },
+      {
+       "ph": 3,
+       "covered_quality": 3217872,
+       "stages": [
+        {
+         "level": 512,
+         "inherited": 0,
+         "placed": 9,
+         "climbs": 399,
+         "moves": 1287,
+         "inserted": 9,
+         "shortlist_inserted": 0,
+         "top_passes": 0,
+         "bottom_passes": 0,
+         "cycles": 0
+        },
+        {
+         "level": 1024,
+         "inherited": 9,
+         "placed": 9,
+         "climbs": 36,
+         "moves": 150,
+         "inserted": 0,
+         "shortlist_inserted": 0,
+         "top_passes": 3,
+         "bottom_passes": 1,
+         "cycles": 0
+        },
+        {
+         "level": 2048,
+         "inherited": 9,
+         "placed": 9,
+         "climbs": 54,
+         "moves": 24,
+         "inserted": 0,
+         "shortlist_inserted": 0,
+         "top_passes": 4,
+         "bottom_passes": 2,
+         "cycles": 0
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "bin": 9,
+     "winner": 2,
+     "patterns": [
+      {
+       "ph": 2,
+       "covered_quality": 3527994,
+       "stages": [
+        {
+         "level": 512,
+         "inherited": 0,
+         "placed": 7,
+         "climbs": 0,
+         "moves": 0,
+         "inserted": 7,
+         "shortlist_inserted": 0,
+         "top_passes": 0,
+         "bottom_passes": 0,
+         "cycles": 0
+        },
+        {
+         "level": 1024,
+         "inherited": 7,
+         "placed": 7,
+         "climbs": 42,
+         "moves": 28,
+         "inserted": 0,
+         "shortlist_inserted": 0,
+         "top_passes": 4,
+         "bottom_passes": 2,
+         "cycles": 0
+        },
+        {
+         "level": 2048,
+         "inherited": 7,
+         "placed": 7,
+         "climbs": 35,
+         "moves": 26,
+         "inserted": 0,
+         "shortlist_inserted": 0,
+         "top_passes": 3,
+         "bottom_passes": 2,
+         "cycles": 0
+        }
+       ]
+      },
+      {
+       "ph": 1,
+       "covered_quality": 3197457,
+       "stages": [
+        {
+         "level": 512,
+         "inherited": 0,
+         "placed": 8,
+         "climbs": 0,
+         "moves": 0,
+         "inserted": 8,
+         "shortlist_inserted": 0,
+         "top_passes": 0,
+         "bottom_passes": 0,
+         "cycles": 0
+        },
+        {
+         "level": 1024,
+         "inherited": 8,
+         "placed": 8,
+         "climbs": 56,
+         "moves": 391,
+         "inserted": 0,
+         "shortlist_inserted": 0,
+         "top_passes": 4,
+         "bottom_passes": 3,
+         "cycles": 0
+        },
+        {
+         "level": 2048,
+         "inherited": 8,
+         "placed": 8,
+         "climbs": 48,
+         "moves": 320,
+         "inserted": 0,
+         "shortlist_inserted": 0,
+         "top_passes": 4,
+         "bottom_passes": 2,
+         "cycles": 0
+        }
+       ]
+      },
+      {
+       "ph": 3,
+       "covered_quality": 3728835,
+       "stages": [
+        {
+         "level": 512,
+         "inherited": 0,
+         "placed": 10,
+         "climbs": 412,
+         "moves": 564,
+         "inserted": 10,
+         "shortlist_inserted": 0,
+         "top_passes": 0,
+         "bottom_passes": 0,
+         "cycles": 0
+        },
+        {
+         "level": 1024,
+         "inherited": 10,
+         "placed": 11,
+         "climbs": 78,
+         "moves": 70,
+         "inserted": 1,
+         "shortlist_inserted": 0,
+         "top_passes": 5,
+         "bottom_passes": 2,
+         "cycles": 0
+        },
+        {
+         "level": 2048,
+         "inherited": 11,
+         "placed": 11,
+         "climbs": 66,
+         "moves": 46,
+         "inserted": 0,
+         "shortlist_inserted": 0,
+         "top_passes": 4,
+         "bottom_passes": 2,
+         "cycles": 0
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "bin": 0,
+     "winner": 1,
+     "patterns": [
+      {
+       "ph": 2,
+       "covered_quality": 2271678,
+       "stages": [
+        {
+         "level": 512,
+         "inherited": 0,
+         "placed": 3,
+         "climbs": 0,
+         "moves": 0,
+         "inserted": 3,
+         "shortlist_inserted": 0,
+         "top_passes": 0,
+         "bottom_passes": 0,
+         "cycles": 0
+        },
+        {
+         "level": 1024,
+         "inherited": 3,
+         "placed": 3,
+         "climbs": 21,
+         "moves": 131,
+         "inserted": 0,
+         "shortlist_inserted": 0,
+         "top_passes": 4,
+         "bottom_passes": 3,
+         "cycles": 0
+        },
+        {
+         "level": 2048,
+         "inherited": 3,
+         "placed": 3,
+         "climbs": 18,
+         "moves": 24,
+         "inserted": 0,
+         "shortlist_inserted": 0,
+         "top_passes": 4,
+         "bottom_passes": 2,
+         "cycles": 0
+        }
+       ]
+      },
+      {
+       "ph": 1,
+       "covered_quality": 2445294,
+       "stages": [
+        {
+         "level": 512,
+         "inherited": 0,
+         "placed": 3,
+         "climbs": 0,
+         "moves": 0,
+         "inserted": 3,
+         "shortlist_inserted": 0,
+         "top_passes": 0,
+         "bottom_passes": 0,
+         "cycles": 0
+        },
+        {
+         "level": 1024,
+         "inherited": 3,
+         "placed": 3,
+         "climbs": 18,
+         "moves": 149,
+         "inserted": 0,
+         "shortlist_inserted": 0,
+         "top_passes": 4,
+         "bottom_passes": 2,
+         "cycles": 0
+        },
+        {
+         "level": 2048,
+         "inherited": 3,
+         "placed": 3,
+         "climbs": 15,
+         "moves": 41,
+         "inserted": 0,
+         "shortlist_inserted": 0,
+         "top_passes": 3,
+         "bottom_passes": 2,
+         "cycles": 0
+        }
+       ]
+      },
+      {
+       "ph": 3,
+       "covered_quality": 1989501,
+       "stages": [
+        {
+         "level": 512,
+         "inherited": 0,
+         "placed": 3,
+         "climbs": 72,
+         "moves": 191,
+         "inserted": 3,
+         "shortlist_inserted": 0,
+         "top_passes": 0,
+         "bottom_passes": 0,
+         "cycles": 0
+        },
+        {
+         "level": 1024,
+         "inherited": 3,
+         "placed": 3,
+         "climbs": 15,
+         "moves": 104,
+         "inserted": 0,
+         "shortlist_inserted": 0,
+         "top_passes": 3,
+         "bottom_passes": 2,
+         "cycles": 0
+        },
+        {
+         "level": 2048,
+         "inherited": 3,
+         "placed": 3,
+         "climbs": 18,
+         "moves": 19,
+         "inserted": 0,
+         "shortlist_inserted": 0,
+         "top_passes": 4,
+         "bottom_passes": 2,
+         "cycles": 0
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "bin": 8,
+     "winner": 1,
+     "patterns": [
+      {
+       "ph": 2,
+       "covered_quality": 2332683,
+       "stages": [
+        {
+         "level": 512,
+         "inherited": 0,
+         "placed": 3,
+         "climbs": 0,
+         "moves": 0,
+         "inserted": 3,
+         "shortlist_inserted": 0,
+         "top_passes": 0,
+         "bottom_passes": 0,
+         "cycles": 0
+        },
+        {
+         "level": 1024,
+         "inherited": 3,
+         "placed": 3,
+         "climbs": 12,
+         "moves": 9,
+         "inserted": 0,
+         "shortlist_inserted": 0,
+         "top_passes": 3,
+         "bottom_passes": 1,
+         "cycles": 0
+        },
+        {
+         "level": 2048,
+         "inherited": 3,
+         "placed": 3,
+         "climbs": 18,
+         "moves": 11,
+         "inserted": 0,
+         "shortlist_inserted": 0,
+         "top_passes": 4,
+         "bottom_passes": 2,
+         "cycles": 0
+        }
+       ]
+      },
+      {
+       "ph": 1,
+       "covered_quality": 2332725,
+       "stages": [
+        {
+         "level": 512,
+         "inherited": 0,
+         "placed": 3,
+         "climbs": 0,
+         "moves": 0,
+         "inserted": 3,
+         "shortlist_inserted": 0,
+         "top_passes": 0,
+         "bottom_passes": 0,
+         "cycles": 0
+        },
+        {
+         "level": 1024,
+         "inherited": 3,
+         "placed": 3,
+         "climbs": 15,
+         "moves": 13,
+         "inserted": 0,
+         "shortlist_inserted": 0,
+         "top_passes": 3,
+         "bottom_passes": 2,
+         "cycles": 0
+        },
+        {
+         "level": 2048,
+         "inherited": 3,
+         "placed": 3,
+         "climbs": 12,
+         "moves": 6,
+         "inserted": 0,
+         "shortlist_inserted": 0,
+         "top_passes": 3,
+         "bottom_passes": 1,
+         "cycles": 0
+        }
+       ]
+      },
+      {
+       "ph": 3,
+       "covered_quality": 2061996,
+       "stages": [
+        {
+         "level": 512,
+         "inherited": 0,
+         "placed": 3,
+         "climbs": 47,
+         "moves": 152,
+         "inserted": 3,
+         "shortlist_inserted": 0,
+         "top_passes": 0,
+         "bottom_passes": 0,
+         "cycles": 0
+        },
+        {
+         "level": 1024,
+         "inherited": 3,
+         "placed": 3,
+         "climbs": 15,
+         "moves": 9,
+         "inserted": 0,
+         "shortlist_inserted": 0,
+         "top_passes": 3,
+         "bottom_passes": 2,
+         "cycles": 0
+        },
+        {
+         "level": 2048,
+         "inherited": 3,
+         "placed": 3,
+         "climbs": 15,
+         "moves": 13,
+         "inserted": 0,
+         "shortlist_inserted": 0,
+         "top_passes": 3,
+         "bottom_passes": 2,
+         "cycles": 0
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "bin": 6,
+     "winner": 1,
+     "patterns": [
+      {
+       "ph": 2,
+       "covered_quality": 2125656,
+       "stages": [
+        {
+         "level": 512,
+         "inherited": 0,
+         "placed": 3,
+         "climbs": 0,
+         "moves": 0,
+         "inserted": 3,
+         "shortlist_inserted": 0,
+         "top_passes": 0,
+         "bottom_passes": 0,
+         "cycles": 0
+        },
+        {
+         "level": 1024,
+         "inherited": 3,
+         "placed": 3,
+         "climbs": 24,
+         "moves": 32,
+         "inserted": 0,
+         "shortlist_inserted": 0,
+         "top_passes": 4,
+         "bottom_passes": 4,
+         "cycles": 0
+        },
+        {
+         "level": 2048,
+         "inherited": 3,
+         "placed": 3,
+         "climbs": 21,
+         "moves": 43,
+         "inserted": 0,
+         "shortlist_inserted": 0,
+         "top_passes": 4,
+         "bottom_passes": 3,
+         "cycles": 0
+        }
+       ]
+      },
+      {
+       "ph": 1,
+       "covered_quality": 2126346,
+       "stages": [
+        {
+         "level": 512,
+         "inherited": 0,
+         "placed": 3,
+         "climbs": 0,
+         "moves": 0,
+         "inserted": 3,
+         "shortlist_inserted": 0,
+         "top_passes": 0,
+         "bottom_passes": 0,
+         "cycles": 0
+        },
+        {
+         "level": 1024,
+         "inherited": 3,
+         "placed": 3,
+         "climbs": 18,
+         "moves": 26,
+         "inserted": 0,
+         "shortlist_inserted": 0,
+         "top_passes": 4,
+         "bottom_passes": 2,
+         "cycles": 0
+        },
+        {
+         "level": 2048,
+         "inherited": 3,
+         "placed": 3,
+         "climbs": 18,
+         "moves": 38,
+         "inserted": 0,
+         "shortlist_inserted": 0,
+         "top_passes": 4,
+         "bottom_passes": 2,
+         "cycles": 0
+        }
+       ]
+      },
+      {
+       "ph": 3,
+       "covered_quality": 2126262,
+       "stages": [
+        {
+         "level": 512,
+         "inherited": 0,
+         "placed": 3,
+         "climbs": 23,
+         "moves": 202,
+         "inserted": 3,
+         "shortlist_inserted": 0,
+         "top_passes": 0,
+         "bottom_passes": 0,
+         "cycles": 0
+        },
+        {
+         "level": 1024,
+         "inherited": 3,
+         "placed": 3,
+         "climbs": 12,
+         "moves": 4,
+         "inserted": 0,
+         "shortlist_inserted": 0,
+         "top_passes": 3,
+         "bottom_passes": 1,
+         "cycles": 0
+        },
+        {
+         "level": 2048,
+         "inherited": 3,
+         "placed": 3,
+         "climbs": 12,
+         "moves": 6,
+         "inserted": 0,
+         "shortlist_inserted": 0,
+         "top_passes": 3,
+         "bottom_passes": 1,
+         "cycles": 0
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "order": [
+    10,
+    7,
+    4,
+    11,
+    1,
+    6,
+    5,
+    2,
+    9,
+    0,
+    8,
+    3
+   ],
+   "unplaced": 0,
+   "raster_cost": 39253531,
+   "unused_quality": 58774483,
+   "hides": 6,
+   "history": [
+    {
+     "bin": 10,
+     "winner": 0,
+     "patterns": [
+      {
+       "ph": 2,
+       "covered_quality": 4053384,
+       "stages": [
+        {
+         "level": 512,
+         "inherited": 0,
+         "placed": 7,
+         "climbs": 0,
+         "moves": 0,
+         "inserted": 7,
+         "shortlist_inserted": 0,
+         "top_passes": 0,
+         "bottom_passes": 0,
+         "cycles": 0
+        },
+        {
+         "level": 1024,
+         "inherited": 7,
+         "placed": 8,
+         "climbs": 56,
+         "moves": 92,
+         "inserted": 1,
+         "shortlist_inserted": 0,
+         "top_passes": 4,
+         "bottom_passes": 3,
+         "cycles": 0
+        },
+        {
+         "level": 2048,
+         "inherited": 8,
+         "placed": 8,
+         "climbs": 56,
+         "moves": 114,
+         "inserted": 0,
+         "shortlist_inserted": 0,
+         "top_passes": 4,
+         "bottom_passes": 3,
+         "cycles": 0
+        }
+       ]
+      },
+      {
+       "ph": 1,
+       "covered_quality": 3808620,
+       "stages": [
+        {
+         "level": 512,
+         "inherited": 0,
+         "placed": 11,
+         "climbs": 0,
+         "moves": 0,
+         "inserted": 11,
+         "shortlist_inserted": 0,
+         "top_passes": 0,
+         "bottom_passes": 0,
+         "cycles": 0
+        },
+        {
+         "level": 1024,
+         "inherited": 11,
+         "placed": 11,
+         "climbs": 88,
+         "moves": 229,
+         "inserted": 0,
+         "shortlist_inserted": 0,
+         "top_passes": 5,
+         "bottom_passes": 3,
+         "cycles": 0
+        },
+        {
+         "level": 2048,
+         "inherited": 11,
+         "placed": 11,
+         "climbs": 66,
+         "moves": 282,
+         "inserted": 0,
+         "shortlist_inserted": 0,
+         "top_passes": 4,
+         "bottom_passes": 2,
+         "cycles": 0
+        }
+       ]
+      },
+      {
+       "ph": 3,
+       "covered_quality": 3673197,
+       "stages": [
+        {
+         "level": 512,
+         "inherited": 0,
+         "placed": 12,
+         "climbs": 742,
+         "moves": 1487,
+         "inserted": 12,
+         "shortlist_inserted": 0,
+         "top_passes": 0,
+         "bottom_passes": 0,
+         "cycles": 0
+        },
+        {
+         "level": 1024,
+         "inherited": 12,
+         "placed": 12,
+         "climbs": 72,
+         "moves": 165,
+         "inserted": 0,
+         "shortlist_inserted": 0,
+         "top_passes": 4,
+         "bottom_passes": 2,
+         "cycles": 0
+        },
+        {
+         "level": 2048,
+         "inherited": 12,
+         "placed": 12,
+         "climbs": 72,
+         "moves": 299,
+         "inserted": 0,
+         "shortlist_inserted": 0,
+         "top_passes": 4,
+         "bottom_passes": 2,
+         "cycles": 0
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "bin": 7,
+     "winner": 1,
+     "patterns": [
+      {
+       "ph": 2,
+       "covered_quality": 3744471,
+       "stages": [
+        {
+         "level": 512,
+         "inherited": 0,
+         "placed": 6,
+         "climbs": 0,
+         "moves": 0,
+         "inserted": 6,
+         "shortlist_inserted": 0,
+         "top_passes": 0,
+         "bottom_passes": 0,
+         "cycles": 0
+        },
+        {
+         "level": 1024,
+         "inherited": 6,
+         "placed": 6,
+         "climbs": 36,
+         "moves": 71,
+         "inserted": 0,
+         "shortlist_inserted": 0,
+         "top_passes": 4,
+         "bottom_passes": 2,
+         "cycles": 0
+        },
+        {
+         "level": 2048,
+         "inherited": 6,
+         "placed": 6,
+         "climbs": 36,
+         "moves": 61,
+         "inserted": 0,
+         "shortlist_inserted": 0,
+         "top_passes": 4,
+         "bottom_passes": 2,
+         "cycles": 0
+        }
+       ]
+      },
+      {
+       "ph": 1,
+       "covered_quality": 4019019,
+       "stages": [
+        {
+         "level": 512,
+         "inherited": 0,
+         "placed": 11,
+         "climbs": 0,
+         "moves": 0,
+         "inserted": 11,
+         "shortlist_inserted": 0,
+         "top_passes": 0,
+         "bottom_passes": 0,
+         "cycles": 0
+        },
+        {
+         "level": 1024,
+         "inherited": 11,
+         "placed": 11,
+         "climbs": 77,
+         "moves": 128,
+         "inserted": 0,
+         "shortlist_inserted": 0,
+         "top_passes": 4,
+         "bottom_passes": 3,
+         "cycles": 0
+        },
+        {
+         "level": 2048,
+         "inherited": 11,
+         "placed": 11,
+         "climbs": 77,
+         "moves": 164,
+         "inserted": 0,
+         "shortlist_inserted": 0,
+         "top_passes": 4,
+         "bottom_passes": 3,
+         "cycles": 0
+        }
+       ]
+      },
+      {
+       "ph": 3,
+       "covered_quality": 3967947,
+       "stages": [
+        {
+         "level": 512,
+         "inherited": 0,
+         "placed": 10,
+         "climbs": 511,
+         "moves": 578,
+         "inserted": 10,
+         "shortlist_inserted": 0,
+         "top_passes": 0,
+         "bottom_passes": 0,
+         "cycles": 0
+        },
+        {
+         "level": 1024,
+         "inherited": 10,
+         "placed": 10,
+         "climbs": 60,
+         "moves": 66,
+         "inserted": 0,
+         "shortlist_inserted": 0,
+         "top_passes": 4,
+         "bottom_passes": 2,
+         "cycles": 0
+        },
+        {
+         "level": 2048,
+         "inherited": 10,
+         "placed": 10,
+         "climbs": 60,
+         "moves": 84,
+         "inserted": 0,
+         "shortlist_inserted": 0,
+         "top_passes": 4,
+         "bottom_passes": 2,
+         "cycles": 0
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "bin": 4,
+     "winner": 1,
+     "patterns": [
+      {
+       "ph": 2,
+       "covered_quality": 2897334,
+       "stages": [
+        {
+         "level": 512,
+         "inherited": 0,
+         "placed": 3,
+         "climbs": 0,
+         "moves": 0,
+         "inserted": 3,
+         "shortlist_inserted": 0,
+         "top_passes": 0,
+         "bottom_passes": 0,
+         "cycles": 0
+        },
+        {
+         "level": 1024,
+         "inherited": 3,
+         "placed": 3,
+         "climbs": 18,
+         "moves": 14,
+         "inserted": 0,
+         "shortlist_inserted": 0,
+         "top_passes": 4,
+         "bottom_passes": 2,
+         "cycles": 0
+        },
+        {
+         "level": 2048,
+         "inherited": 3,
+         "placed": 3,
+         "climbs": 18,
+         "moves": 28,
+         "inserted": 0,
+         "shortlist_inserted": 0,
+         "top_passes": 4,
+         "bottom_passes": 2,
+         "cycles": 0
+        }
+       ]
+      },
+      {
+       "ph": 1,
+       "covered_quality": 3009897,
+       "stages": [
+        {
+         "level": 512,
+         "inherited": 0,
+         "placed": 4,
+         "climbs": 0,
+         "moves": 0,
+         "inserted": 4,
+         "shortlist_inserted": 0,
+         "top_passes": 0,
+         "bottom_passes": 0,
+         "cycles": 0
+        },
+        {
+         "level": 1024,
+         "inherited": 4,
+         "placed": 4,
+         "climbs": 24,
+         "moves": 63,
+         "inserted": 0,
+         "shortlist_inserted": 0,
+         "top_passes": 4,
+         "bottom_passes": 2,
+         "cycles": 0
+        },
+        {
+         "level": 2048,
+         "inherited": 4,
+         "placed": 4,
+         "climbs": 24,
+         "moves": 58,
+         "inserted": 0,
+         "shortlist_inserted": 0,
+         "top_passes": 4,
+         "bottom_passes": 2,
+         "cycles": 0
+        }
+       ]
+      },
+      {
+       "ph": 3,
+       "covered_quality": 2787594,
+       "stages": [
+        {
+         "level": 512,
+         "inherited": 0,
+         "placed": 5,
+         "climbs": 132,
+         "moves": 174,
+         "inserted": 5,
+         "shortlist_inserted": 0,
+         "top_passes": 0,
+         "bottom_passes": 0,
+         "cycles": 0
+        },
+        {
+         "level": 1024,
+         "inherited": 5,
+         "placed": 5,
+         "climbs": 30,
+         "moves": 20,
+         "inserted": 0,
+         "shortlist_inserted": 0,
+         "top_passes": 4,
+         "bottom_passes": 2,
+         "cycles": 0
+        },
+        {
+         "level": 2048,
+         "inherited": 5,
+         "placed": 5,
+         "climbs": 30,
+         "moves": 16,
+         "inserted": 0,
+         "shortlist_inserted": 0,
+         "top_passes": 4,
+         "bottom_passes": 2,
+         "cycles": 0
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "bin": 11,
+     "winner": 2,
+     "patterns": [
+      {
+       "ph": 2,
+       "covered_quality": 3453393,
+       "stages": [
+        {
+         "level": 512,
+         "inherited": 0,
+         "placed": 4,
+         "climbs": 0,
+         "moves": 0,
+         "inserted": 4,
+         "shortlist_inserted": 0,
+         "top_passes": 0,
+         "bottom_passes": 0,
+         "cycles": 0
+        },
+        {
+         "level": 1024,
+         "inherited": 4,
+         "placed": 4,
+         "climbs": 24,
+         "moves": 55,
+         "inserted": 0,
+         "shortlist_inserted": 0,
+         "top_passes": 4,
+         "bottom_passes": 2,
+         "cycles": 0
+        },
+        {
+         "level": 2048,
+         "inherited": 4,
+         "placed": 4,
+         "climbs": 24,
+         "moves": 17,
+         "inserted": 0,
+         "shortlist_inserted": 0,
+         "top_passes": 4,
+         "bottom_passes": 2,
+         "cycles": 0
+        }
+       ]
+      },
+      {
+       "ph": 1,
+       "covered_quality": 3655047,
+       "stages": [
+        {
+         "level": 512,
+         "inherited": 0,
+         "placed": 5,
+         "climbs": 0,
+         "moves": 0,
+         "inserted": 5,
+         "shortlist_inserted": 0,
+         "top_passes": 0,
+         "bottom_passes": 0,
+         "cycles": 0
+        },
+        {
+         "level": 1024,
+         "inherited": 5,
+         "placed": 5,
+         "climbs": 30,
+         "moves": 151,
+         "inserted": 0,
+         "shortlist_inserted": 0,
+         "top_passes": 4,
+         "bottom_passes": 2,
+         "cycles": 0
+        },
+        {
+         "level": 2048,
+         "inherited": 5,
+         "placed": 6,
+         "climbs": 40,
+         "moves": 105,
+         "inserted": 1,
+         "shortlist_inserted": 0,
+         "top_passes": 5,
+         "bottom_passes": 2,
+         "cycles": 0
+        }
+       ]
+      },
+      {
+       "ph": 3,
+       "covered_quality": 3655143,
+       "stages": [
+        {
+         "level": 512,
+         "inherited": 0,
+         "placed": 6,
+         "climbs": 149,
+         "moves": 275,
+         "inserted": 6,
+         "shortlist_inserted": 0,
+         "top_passes": 0,
+         "bottom_passes": 0,
+         "cycles": 0
+        },
+        {
+         "level": 1024,
+         "inherited": 6,
+         "placed": 6,
+         "climbs": 36,
+         "moves": 18,
+         "inserted": 0,
+         "shortlist_inserted": 0,
+         "top_passes": 4,
+         "bottom_passes": 2,
+         "cycles": 0
+        },
+        {
+         "level": 2048,
+         "inherited": 6,
+         "placed": 6,
+         "climbs": 24,
+         "moves": 12,
+         "inserted": 0,
+         "shortlist_inserted": 0,
+         "top_passes": 3,
+         "bottom_passes": 1,
+         "cycles": 0
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "bin": 1,
+     "winner": 2,
+     "patterns": [
+      {
+       "ph": 2,
+       "covered_quality": 2271519,
+       "stages": [
+        {
+         "level": 512,
+         "inherited": 0,
+         "placed": 3,
+         "climbs": 0,
+         "moves": 0,
+         "inserted": 3,
+         "shortlist_inserted": 0,
+         "top_passes": 0,
+         "bottom_passes": 0,
+         "cycles": 0
+        },
+        {
+         "level": 1024,
+         "inherited": 3,
+         "placed": 3,
+         "climbs": 18,
+         "moves": 41,
+         "inserted": 0,
+         "shortlist_inserted": 0,
+         "top_passes": 4,
+         "bottom_passes": 2,
+         "cycles": 0
+        },
+        {
+         "level": 2048,
+         "inherited": 3,
+         "placed": 3,
+         "climbs": 18,
+         "moves": 80,
+         "inserted": 0,
+         "shortlist_inserted": 0,
+         "top_passes": 4,
+         "bottom_passes": 2,
+         "cycles": 0
+        }
+       ]
+      },
+      {
+       "ph": 1,
+       "covered_quality": 2271537,
+       "stages": [
+        {
+         "level": 512,
+         "inherited": 0,
+         "placed": 3,
+         "climbs": 0,
+         "moves": 0,
+         "inserted": 3,
+         "shortlist_inserted": 0,
+         "top_passes": 0,
+         "bottom_passes": 0,
+         "cycles": 0
+        },
+        {
+         "level": 1024,
+         "inherited": 3,
+         "placed": 3,
+         "climbs": 18,
+         "moves": 60,
+         "inserted": 0,
+         "shortlist_inserted": 0,
+         "top_passes": 4,
+         "bottom_passes": 2,
+         "cycles": 0
+        },
+        {
+         "level": 2048,
+         "inherited": 3,
+         "placed": 3,
+         "climbs": 18,
+         "moves": 103,
+         "inserted": 0,
+         "shortlist_inserted": 0,
+         "top_passes": 4,
+         "bottom_passes": 2,
+         "cycles": 0
+        }
+       ]
+      },
+      {
+       "ph": 3,
+       "covered_quality": 2332734,
+       "stages": [
+        {
+         "level": 512,
+         "inherited": 0,
+         "placed": 3,
+         "climbs": 36,
+         "moves": 77,
+         "inserted": 3,
+         "shortlist_inserted": 0,
+         "top_passes": 0,
+         "bottom_passes": 0,
+         "cycles": 0
+        },
+        {
+         "level": 1024,
+         "inherited": 3,
+         "placed": 3,
+         "climbs": 15,
+         "moves": 27,
+         "inserted": 0,
+         "shortlist_inserted": 0,
+         "top_passes": 3,
+         "bottom_passes": 2,
+         "cycles": 0
+        },
+        {
+         "level": 2048,
+         "inherited": 3,
+         "placed": 3,
+         "climbs": 12,
+         "moves": 7,
+         "inserted": 0,
+         "shortlist_inserted": 0,
+         "top_passes": 3,
+         "bottom_passes": 1,
+         "cycles": 0
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "bin": 6,
+     "winner": 0,
+     "patterns": [
+      {
+       "ph": 2,
+       "covered_quality": 1726482,
+       "stages": [
+        {
+         "level": 512,
+         "inherited": 0,
+         "placed": 2,
+         "climbs": 0,
+         "moves": 0,
+         "inserted": 2,
+         "shortlist_inserted": 0,
+         "top_passes": 0,
+         "bottom_passes": 0,
+         "cycles": 0
+        },
+        {
+         "level": 1024,
+         "inherited": 2,
+         "placed": 2,
+         "climbs": 14,
+         "moves": 32,
+         "inserted": 0,
+         "shortlist_inserted": 0,
+         "top_passes": 4,
+         "bottom_passes": 3,
+         "cycles": 0
+        },
+        {
+         "level": 2048,
+         "inherited": 2,
+         "placed": 2,
+         "climbs": 14,
+         "moves": 23,
+         "inserted": 0,
+         "shortlist_inserted": 0,
+         "top_passes": 4,
+         "bottom_passes": 3,
+         "cycles": 0
+        }
+       ]
+      },
+      {
+       "ph": 1,
+       "covered_quality": 1726458,
+       "stages": [
+        {
+         "level": 512,
+         "inherited": 0,
+         "placed": 2,
+         "climbs": 0,
+         "moves": 0,
+         "inserted": 2,
+         "shortlist_inserted": 0,
+         "top_passes": 0,
+         "bottom_passes": 0,
+         "cycles": 0
+        },
+        {
+         "level": 1024,
+         "inherited": 2,
+         "placed": 2,
+         "climbs": 14,
+         "moves": 47,
+         "inserted": 0,
+         "shortlist_inserted": 0,
+         "top_passes": 5,
+         "bottom_passes": 2,
+         "cycles": 0
+        },
+        {
+         "level": 2048,
+         "inherited": 2,
+         "placed": 2,
+         "climbs": 16,
+         "moves": 52,
+         "inserted": 0,
+         "shortlist_inserted": 0,
+         "top_passes": 6,
+         "bottom_passes": 2,
+         "cycles": 0
+        }
+       ]
+      },
+      {
+       "ph": 3,
+       "covered_quality": 1726482,
+       "stages": [
+        {
+         "level": 512,
+         "inherited": 0,
+         "placed": 2,
+         "climbs": 12,
+         "moves": 28,
+         "inserted": 2,
+         "shortlist_inserted": 0,
+         "top_passes": 0,
+         "bottom_passes": 0,
+         "cycles": 0
+        },
+        {
+         "level": 1024,
+         "inherited": 2,
+         "placed": 2,
+         "climbs": 8,
+         "moves": 3,
+         "inserted": 0,
+         "shortlist_inserted": 0,
+         "top_passes": 3,
+         "bottom_passes": 1,
+         "cycles": 0
+        },
+        {
+         "level": 2048,
+         "inherited": 2,
+         "placed": 2,
+         "climbs": 8,
+         "moves": 8,
+         "inserted": 0,
+         "shortlist_inserted": 0,
+         "top_passes": 3,
+         "bottom_passes": 1,
+         "cycles": 0
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "order": [
+    5,
+    7,
+    9,
+    4,
+    3,
+    0,
+    1,
+    11,
+    8,
+    10,
+    6,
+    2
+   ],
+   "unplaced": 0,
+   "raster_cost": 36751867,
+   "unused_quality": 58775791,
+   "hides": 6,
+   "history": [
+    {
+     "bin": 5,
+     "winner": 0,
+     "patterns": [
+      {
+       "ph": 2,
+       "covered_quality": 3115389,
+       "stages": [
+        {
+         "level": 512,
+         "inherited": 0,
+         "placed": 7,
+         "climbs": 0,
+         "moves": 0,
+         "inserted": 7,
+         "shortlist_inserted": 0,
+         "top_passes": 0,
+         "bottom_passes": 0,
+         "cycles": 0
+        },
+        {
+         "level": 1024,
+         "inherited": 7,
+         "placed": 7,
+         "climbs": 49,
+         "moves": 173,
+         "inserted": 0,
+         "shortlist_inserted": 0,
+         "top_passes": 4,
+         "bottom_passes": 3,
+         "cycles": 0
+        },
+        {
+         "level": 2048,
+         "inherited": 7,
+         "placed": 7,
+         "climbs": 56,
+         "moves": 90,
+         "inserted": 0,
+         "shortlist_inserted": 0,
+         "top_passes": 6,
+         "bottom_passes": 2,
+         "cycles": 0
+        }
+       ]
+      },
+      {
+       "ph": 1,
+       "covered_quality": 3092565,
+       "stages": [
+        {
+         "level": 512,
+         "inherited": 0,
+         "placed": 9,
+         "climbs": 0,
+         "moves": 0,
+         "inserted": 9,
+         "shortlist_inserted": 0,
+         "top_passes": 0,
+         "bottom_passes": 0,
+         "cycles": 0
+        },
+        {
+         "level": 1024,
+         "inherited": 9,
+         "placed": 9,
+         "climbs": 63,
+         "moves": 108,
+         "inserted": 0,
+         "shortlist_inserted": 0,
+         "top_passes": 5,
+         "bottom_passes": 2,
+         "cycles": 0
+        },
+        {
+         "level": 2048,
+         "inherited": 9,
+         "placed": 9,
+         "climbs": 63,
+         "moves": 77,
+         "inserted": 0,
+         "shortlist_inserted": 0,
+         "top_passes": 5,
+         "bottom_passes": 2,
+         "cycles": 0
+        }
+       ]
+      },
+      {
+       "ph": 3,
+       "covered_quality": 2885826,
+       "stages": [
+        {
+         "level": 512,
+         "inherited": 0,
+         "placed": 11,
+         "climbs": 566,
+         "moves": 1174,
+         "inserted": 11,
+         "shortlist_inserted": 0,
+         "top_passes": 0,
+         "bottom_passes": 0,
+         "cycles": 0
+        },
+        {
+         "level": 1024,
+         "inherited": 11,
+         "placed": 11,
+         "climbs": 77,
+         "moves": 128,
+         "inserted": 0,
+         "shortlist_inserted": 0,
+         "top_passes": 4,
+         "bottom_passes": 3,
+         "cycles": 0
+        },
+        {
+         "level": 2048,
+         "inherited": 11,
+         "placed": 11,
+         "climbs": 77,
+         "moves": 156,
+         "inserted": 0,
+         "shortlist_inserted": 0,
+         "top_passes": 4,
+         "bottom_passes": 3,
+         "cycles": 0
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "bin": 7,
+     "winner": 1,
+     "patterns": [
+      {
+       "ph": 2,
+       "covered_quality": 3820161,
+       "stages": [
+        {
+         "level": 512,
+         "inherited": 0,
+         "placed": 7,
+         "climbs": 0,
+         "moves": 0,
+         "inserted": 7,
+         "shortlist_inserted": 0,
+         "top_passes": 0,
+         "bottom_passes": 0,
+         "cycles": 0
+        },
+        {
+         "level": 1024,
+         "inherited": 7,
+         "placed": 7,
+         "climbs": 42,
+         "moves": 188,
+         "inserted": 0,
+         "shortlist_inserted": 0,
+         "top_passes": 4,
+         "bottom_passes": 2,
+         "cycles": 0
+        },
+        {
+         "level": 2048,
+         "inherited": 7,
+         "placed": 7,
+         "climbs": 42,
+         "moves": 330,
+         "inserted": 0,
+         "shortlist_inserted": 0,
+         "top_passes": 4,
+         "bottom_passes": 2,
+         "cycles": 0
+        }
+       ]
+      },
+      {
+       "ph": 1,
+       "covered_quality": 3881973,
+       "stages": [
+        {
+         "level": 512,
+         "inherited": 0,
+         "placed": 9,
+         "climbs": 0,
+         "moves": 0,
+         "inserted": 9,
+         "shortlist_inserted": 0,
+         "top_passes": 0,
+         "bottom_passes": 0,
+         "cycles": 0
+        },
+        {
+         "level": 1024,
+         "inherited": 9,
+         "placed": 9,
+         "climbs": 54,
+         "moves": 63,
+         "inserted": 0,
+         "shortlist_inserted": 0,
+         "top_passes": 4,
+         "bottom_passes": 2,
+         "cycles": 0
+        },
+        {
+         "level": 2048,
+         "inherited": 9,
+         "placed": 9,
+         "climbs": 63,
+         "moves": 78,
+         "inserted": 0,
+         "shortlist_inserted": 0,
+         "top_passes": 4,
+         "bottom_passes": 3,
+         "cycles": 0
+        }
+       ]
+      },
+      {
+       "ph": 3,
+       "covered_quality": 3656658,
+       "stages": [
+        {
+         "level": 512,
+         "inherited": 0,
+         "placed": 11,
+         "climbs": 536,
+         "moves": 1052,
+         "inserted": 11,
+         "shortlist_inserted": 0,
+         "top_passes": 0,
+         "bottom_passes": 0,
+         "cycles": 0
+        },
+        {
+         "level": 1024,
+         "inherited": 11,
+         "placed": 11,
+         "climbs": 77,
+         "moves": 28,
+         "inserted": 0,
+         "shortlist_inserted": 0,
+         "top_passes": 4,
+         "bottom_passes": 3,
+         "cycles": 0
+        },
+        {
+         "level": 2048,
+         "inherited": 11,
+         "placed": 11,
+         "climbs": 66,
+         "moves": 51,
+         "inserted": 0,
+         "shortlist_inserted": 0,
+         "top_passes": 4,
+         "bottom_passes": 2,
+         "cycles": 0
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "bin": 9,
+     "winner": 0,
+     "patterns": [
+      {
+       "ph": 2,
+       "covered_quality": 4322259,
+       "stages": [
+        {
+         "level": 512,
+         "inherited": 0,
+         "placed": 7,
+         "climbs": 0,
+         "moves": 0,
+         "inserted": 7,
+         "shortlist_inserted": 0,
+         "top_passes": 0,
+         "bottom_passes": 0,
+         "cycles": 0
+        },
+        {
+         "level": 1024,
+         "inherited": 7,
+         "placed": 8,
+         "climbs": 48,
+         "moves": 64,
+         "inserted": 1,
+         "shortlist_inserted": 0,
+         "top_passes": 4,
+         "bottom_passes": 2,
+         "cycles": 0
+        },
+        {
+         "level": 2048,
+         "inherited": 8,
+         "placed": 8,
+         "climbs": 48,
+         "moves": 122,
+         "inserted": 0,
+         "shortlist_inserted": 0,
+         "top_passes": 4,
+         "bottom_passes": 2,
+         "cycles": 0
+        }
+       ]
+      },
+      {
+       "ph": 1,
+       "covered_quality": 3663912,
+       "stages": [
+        {
+         "level": 512,
+         "inherited": 0,
+         "placed": 6,
+         "climbs": 0,
+         "moves": 0,
+         "inserted": 6,
+         "shortlist_inserted": 0,
+         "top_passes": 0,
+         "bottom_passes": 0,
+         "cycles": 0
+        },
+        {
+         "level": 1024,
+         "inherited": 6,
+         "placed": 6,
+         "climbs": 36,
+         "moves": 243,
+         "inserted": 0,
+         "shortlist_inserted": 0,
+         "top_passes": 4,
+         "bottom_passes": 2,
+         "cycles": 0
+        },
+        {
+         "level": 2048,
+         "inherited": 6,
+         "placed": 6,
+         "climbs": 36,
+         "moves": 142,
+         "inserted": 0,
+         "shortlist_inserted": 0,
+         "top_passes": 4,
+         "bottom_passes": 2,
+         "cycles": 0
+        }
+       ]
+      },
+      {
+       "ph": 3,
+       "covered_quality": 3066939,
+       "stages": [
+        {
+         "level": 512,
+         "inherited": 0,
+         "placed": 6,
+         "climbs": 183,
+         "moves": 1136,
+         "inserted": 6,
+         "shortlist_inserted": 0,
+         "top_passes": 0,
+         "bottom_passes": 0,
+         "cycles": 0
+        },
+        {
+         "level": 1024,
+         "inherited": 6,
+         "placed": 6,
+         "climbs": 36,
+         "moves": 162,
+         "inserted": 0,
+         "shortlist_inserted": 0,
+         "top_passes": 4,
+         "bottom_passes": 2,
+         "cycles": 0
+        },
+        {
+         "level": 2048,
+         "inherited": 6,
+         "placed": 6,
+         "climbs": 36,
+         "moves": 134,
+         "inserted": 0,
+         "shortlist_inserted": 0,
+         "top_passes": 4,
+         "bottom_passes": 2,
+         "cycles": 0
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "bin": 4,
+     "winner": 2,
+     "patterns": [
+      {
+       "ph": 2,
+       "covered_quality": 2244639,
+       "stages": [
+        {
+         "level": 512,
+         "inherited": 0,
+         "placed": 3,
+         "climbs": 0,
+         "moves": 0,
+         "inserted": 3,
+         "shortlist_inserted": 0,
+         "top_passes": 0,
+         "bottom_passes": 0,
+         "cycles": 0
+        },
+        {
+         "level": 1024,
+         "inherited": 3,
+         "placed": 3,
+         "climbs": 18,
+         "moves": 14,
+         "inserted": 0,
+         "shortlist_inserted": 0,
+         "top_passes": 4,
+         "bottom_passes": 2,
+         "cycles": 0
+        },
+        {
+         "level": 2048,
+         "inherited": 3,
+         "placed": 3,
+         "climbs": 18,
+         "moves": 27,
+         "inserted": 0,
+         "shortlist_inserted": 0,
+         "top_passes": 4,
+         "bottom_passes": 2,
+         "cycles": 0
+        }
+       ]
+      },
+      {
+       "ph": 1,
+       "covered_quality": 2141085,
+       "stages": [
+        {
+         "level": 512,
+         "inherited": 0,
+         "placed": 4,
+         "climbs": 0,
+         "moves": 0,
+         "inserted": 4,
+         "shortlist_inserted": 0,
+         "top_passes": 0,
+         "bottom_passes": 0,
+         "cycles": 0
+        },
+        {
+         "level": 1024,
+         "inherited": 4,
+         "placed": 4,
+         "climbs": 16,
+         "moves": 13,
+         "inserted": 0,
+         "shortlist_inserted": 0,
+         "top_passes": 3,
+         "bottom_passes": 1,
+         "cycles": 0
+        },
+        {
+         "level": 2048,
+         "inherited": 4,
+         "placed": 4,
+         "climbs": 16,
+         "moves": 7,
+         "inserted": 0,
+         "shortlist_inserted": 0,
+         "top_passes": 3,
+         "bottom_passes": 1,
+         "cycles": 0
+        }
+       ]
+      },
+      {
+       "ph": 3,
+       "covered_quality": 2540925,
+       "stages": [
+        {
+         "level": 512,
+         "inherited": 0,
+         "placed": 4,
+         "climbs": 87,
+         "moves": 148,
+         "inserted": 4,
+         "shortlist_inserted": 0,
+         "top_passes": 0,
+         "bottom_passes": 0,
+         "cycles": 0
+        },
+        {
+         "level": 1024,
+         "inherited": 4,
+         "placed": 4,
+         "climbs": 28,
+         "moves": 37,
+         "inserted": 0,
+         "shortlist_inserted": 0,
+         "top_passes": 5,
+         "bottom_passes": 2,
+         "cycles": 0
+        },
+        {
+         "level": 2048,
+         "inherited": 4,
+         "placed": 4,
+         "climbs": 28,
+         "moves": 108,
+         "inserted": 0,
+         "shortlist_inserted": 0,
+         "top_passes": 5,
+         "bottom_passes": 2,
+         "cycles": 0
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "bin": 3,
+     "winner": 2,
+     "patterns": [
+      {
+       "ph": 2,
+       "covered_quality": 3292161,
+       "stages": [
+        {
+         "level": 512,
+         "inherited": 0,
+         "placed": 3,
+         "climbs": 0,
+         "moves": 0,
+         "inserted": 3,
+         "shortlist_inserted": 0,
+         "top_passes": 0,
+         "bottom_passes": 0,
+         "cycles": 0
+        },
+        {
+         "level": 1024,
+         "inherited": 3,
+         "placed": 4,
+         "climbs": 27,
+         "moves": 140,
+         "inserted": 1,
+         "shortlist_inserted": 0,
+         "top_passes": 4,
+         "bottom_passes": 4,
+         "cycles": 0
+        },
+        {
+         "level": 2048,
+         "inherited": 4,
+         "placed": 4,
+         "climbs": 32,
+         "moves": 35,
+         "inserted": 0,
+         "shortlist_inserted": 0,
+         "top_passes": 5,
+         "bottom_passes": 3,
+         "cycles": 0
+        }
+       ]
+      },
+      {
+       "ph": 1,
+       "covered_quality": 3663915,
+       "stages": [
+        {
+         "level": 512,
+         "inherited": 0,
+         "placed": 4,
+         "climbs": 0,
+         "moves": 0,
+         "inserted": 4,
+         "shortlist_inserted": 0,
+         "top_passes": 0,
+         "bottom_passes": 0,
+         "cycles": 0
+        },
+        {
+         "level": 1024,
+         "inherited": 4,
+         "placed": 4,
+         "climbs": 28,
+         "moves": 135,
+         "inserted": 0,
+         "shortlist_inserted": 0,
+         "top_passes": 5,
+         "bottom_passes": 2,
+         "cycles": 0
+        },
+        {
+         "level": 2048,
+         "inherited": 4,
+         "placed": 4,
+         "climbs": 24,
+         "moves": 196,
+         "inserted": 0,
+         "shortlist_inserted": 0,
+         "top_passes": 4,
+         "bottom_passes": 2,
+         "cycles": 0
+        }
+       ]
+      },
+      {
+       "ph": 3,
+       "covered_quality": 3664365,
+       "stages": [
+        {
+         "level": 512,
+         "inherited": 0,
+         "placed": 3,
+         "climbs": 51,
+         "moves": 481,
+         "inserted": 3,
+         "shortlist_inserted": 0,
+         "top_passes": 0,
+         "bottom_passes": 0,
+         "cycles": 0
+        },
+        {
+         "level": 1024,
+         "inherited": 3,
+         "placed": 4,
+         "climbs": 27,
+         "moves": 96,
+         "inserted": 1,
+         "shortlist_inserted": 0,
+         "top_passes": 5,
+         "bottom_passes": 2,
+         "cycles": 0
+        },
+        {
+         "level": 2048,
+         "inherited": 4,
+         "placed": 4,
+         "climbs": 24,
+         "moves": 30,
+         "inserted": 0,
+         "shortlist_inserted": 0,
+         "top_passes": 4,
+         "bottom_passes": 2,
+         "cycles": 0
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "bin": 0,
+     "winner": 0,
+     "patterns": [
+      {
+       "ph": 2,
+       "covered_quality": 1270440,
+       "stages": [
+        {
+         "level": 512,
+         "inherited": 0,
+         "placed": 2,
+         "climbs": 0,
+         "moves": 0,
+         "inserted": 2,
+         "shortlist_inserted": 0,
+         "top_passes": 0,
+         "bottom_passes": 0,
+         "cycles": 0
+        },
+        {
+         "level": 1024,
+         "inherited": 2,
+         "placed": 2,
+         "climbs": 14,
+         "moves": 175,
+         "inserted": 0,
+         "shortlist_inserted": 0,
+         "top_passes": 4,
+         "bottom_passes": 3,
+         "cycles": 0
+        },
+        {
+         "level": 2048,
+         "inherited": 2,
+         "placed": 2,
+         "climbs": 14,
+         "moves": 384,
+         "inserted": 0,
+         "shortlist_inserted": 0,
+         "top_passes": 4,
+         "bottom_passes": 3,
+         "cycles": 0
+        }
+       ]
+      },
+      {
+       "ph": 1,
+       "covered_quality": 1270440,
+       "stages": [
+        {
+         "level": 512,
+         "inherited": 0,
+         "placed": 2,
+         "climbs": 0,
+         "moves": 0,
+         "inserted": 2,
+         "shortlist_inserted": 0,
+         "top_passes": 0,
+         "bottom_passes": 0,
+         "cycles": 0
+        },
+        {
+         "level": 1024,
+         "inherited": 2,
+         "placed": 2,
+         "climbs": 10,
+         "moves": 13,
+         "inserted": 0,
+         "shortlist_inserted": 0,
+         "top_passes": 3,
+         "bottom_passes": 2,
+         "cycles": 0
+        },
+        {
+         "level": 2048,
+         "inherited": 2,
+         "placed": 2,
+         "climbs": 10,
+         "moves": 14,
+         "inserted": 0,
+         "shortlist_inserted": 0,
+         "top_passes": 3,
+         "bottom_passes": 2,
+         "cycles": 0
+        }
+       ]
+      },
+      {
+       "ph": 3,
+       "covered_quality": 1270440,
+       "stages": [
+        {
+         "level": 512,
+         "inherited": 0,
+         "placed": 2,
+         "climbs": 8,
+         "moves": 23,
+         "inserted": 2,
+         "shortlist_inserted": 0,
+         "top_passes": 0,
+         "bottom_passes": 0,
+         "cycles": 0
+        },
+        {
+         "level": 1024,
+         "inherited": 2,
+         "placed": 2,
+         "climbs": 10,
+         "moves": 9,
+         "inserted": 0,
+         "shortlist_inserted": 0,
+         "top_passes": 3,
+         "bottom_passes": 2,
+         "cycles": 0
+        },
+        {
+         "level": 2048,
+         "inherited": 2,
+         "placed": 2,
+         "climbs": 12,
+         "moves": 22,
+         "inserted": 0,
+         "shortlist_inserted": 0,
+         "top_passes": 4,
+         "bottom_passes": 2,
+         "cycles": 0
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "order": [
+    9,
+    4,
+    6,
+    2,
+    0,
+    3,
+    10,
+    11,
+    5,
+    1,
+    8,
+    7
+   ],
+   "unplaced": 0,
+   "raster_cost": 38759428,
+   "unused_quality": 58775776,
+   "hides": 6,
+   "history": [
+    {
+     "bin": 9,
+     "winner": 1,
+     "patterns": [
+      {
+       "ph": 2,
+       "covered_quality": 4323237,
+       "stages": [
+        {
+         "level": 512,
+         "inherited": 0,
+         "placed": 9,
+         "climbs": 0,
+         "moves": 0,
+         "inserted": 9,
+         "shortlist_inserted": 0,
+         "top_passes": 0,
+         "bottom_passes": 0,
+         "cycles": 0
+        },
+        {
+         "level": 1024,
+         "inherited": 9,
+         "placed": 9,
+         "climbs": 72,
+         "moves": 233,
+         "inserted": 0,
+         "shortlist_inserted": 0,
+         "top_passes": 5,
+         "bottom_passes": 3,
+         "cycles": 0
+        },
+        {
+         "level": 2048,
+         "inherited": 9,
+         "placed": 9,
+         "climbs": 72,
+         "moves": 283,
+         "inserted": 0,
+         "shortlist_inserted": 0,
+         "top_passes": 5,
+         "bottom_passes": 3,
+         "cycles": 0
+        }
+       ]
+      },
+      {
+       "ph": 1,
+       "covered_quality": 4357884,
+       "stages": [
+        {
+         "level": 512,
+         "inherited": 0,
+         "placed": 10,
+         "climbs": 0,
+         "moves": 0,
+         "inserted": 10,
+         "shortlist_inserted": 0,
+         "top_passes": 0,
+         "bottom_passes": 0,
+         "cycles": 0
+        },
+        {
+         "level": 1024,
+         "inherited": 10,
+         "placed": 10,
+         "climbs": 60,
+         "moves": 53,
+         "inserted": 0,
+         "shortlist_inserted": 0,
+         "top_passes": 4,
+         "bottom_passes": 2,
+         "cycles": 0
+        },
+        {
+         "level": 2048,
+         "inherited": 10,
+         "placed": 10,
+         "climbs": 60,
+         "moves": 52,
+         "inserted": 0,
+         "shortlist_inserted": 0,
+         "top_passes": 4,
+         "bottom_passes": 2,
+         "cycles": 0
+        }
+       ]
+      },
+      {
+       "ph": 3,
+       "covered_quality": 3550806,
+       "stages": [
+        {
+         "level": 512,
+         "inherited": 0,
+         "placed": 12,
+         "climbs": 762,
+         "moves": 1412,
+         "inserted": 12,
+         "shortlist_inserted": 0,
+         "top_passes": 0,
+         "bottom_passes": 0,
+         "cycles": 0
+        },
+        {
+         "level": 1024,
+         "inherited": 12,
+         "placed": 12,
+         "climbs": 72,
+         "moves": 34,
+         "inserted": 0,
+         "shortlist_inserted": 0,
+         "top_passes": 4,
+         "bottom_passes": 2,
+         "cycles": 0
+        },
+        {
+         "level": 2048,
+         "inherited": 12,
+         "placed": 12,
+         "climbs": 72,
+         "moves": 63,
+         "inserted": 0,
+         "shortlist_inserted": 0,
+         "top_passes": 4,
+         "bottom_passes": 2,
+         "cycles": 0
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "bin": 4,
+     "winner": 1,
+     "patterns": [
+      {
+       "ph": 2,
+       "covered_quality": 2897334,
+       "stages": [
+        {
+         "level": 512,
+         "inherited": 0,
+         "placed": 3,
+         "climbs": 0,
+         "moves": 0,
+         "inserted": 3,
+         "shortlist_inserted": 0,
+         "top_passes": 0,
+         "bottom_passes": 0,
+         "cycles": 0
+        },
+        {
+         "level": 1024,
+         "inherited": 3,
+         "placed": 3,
+         "climbs": 18,
+         "moves": 14,
+         "inserted": 0,
+         "shortlist_inserted": 0,
+         "top_passes": 4,
+         "bottom_passes": 2,
+         "cycles": 0
+        },
+        {
+         "level": 2048,
+         "inherited": 3,
+         "placed": 3,
+         "climbs": 18,
+         "moves": 28,
+         "inserted": 0,
+         "shortlist_inserted": 0,
+         "top_passes": 4,
+         "bottom_passes": 2,
+         "cycles": 0
+        }
+       ]
+      },
+      {
+       "ph": 1,
+       "covered_quality": 3040491,
+       "stages": [
+        {
+         "level": 512,
+         "inherited": 0,
+         "placed": 6,
+         "climbs": 0,
+         "moves": 0,
+         "inserted": 6,
+         "shortlist_inserted": 0,
+         "top_passes": 0,
+         "bottom_passes": 0,
+         "cycles": 0
+        },
+        {
+         "level": 1024,
+         "inherited": 6,
+         "placed": 6,
+         "climbs": 36,
+         "moves": 35,
+         "inserted": 0,
+         "shortlist_inserted": 0,
+         "top_passes": 4,
+         "bottom_passes": 2,
+         "cycles": 0
+        },
+        {
+         "level": 2048,
+         "inherited": 6,
+         "placed": 6,
+         "climbs": 36,
+         "moves": 72,
+         "inserted": 0,
+         "shortlist_inserted": 0,
+         "top_passes": 4,
+         "bottom_passes": 2,
+         "cycles": 0
+        }
+       ]
+      },
+      {
+       "ph": 3,
+       "covered_quality": 2796225,
+       "stages": [
+        {
+         "level": 512,
+         "inherited": 0,
+         "placed": 8,
+         "climbs": 343,
+         "moves": 748,
+         "inserted": 8,
+         "shortlist_inserted": 0,
+         "top_passes": 0,
+         "bottom_passes": 0,
+         "cycles": 0
+        },
+        {
+         "level": 1024,
+         "inherited": 8,
+         "placed": 8,
+         "climbs": 48,
+         "moves": 21,
+         "inserted": 0,
+         "shortlist_inserted": 0,
+         "top_passes": 4,
+         "bottom_passes": 2,
+         "cycles": 0
+        },
+        {
+         "level": 2048,
+         "inherited": 8,
+         "placed": 8,
+         "climbs": 48,
+         "moves": 52,
+         "inserted": 0,
+         "shortlist_inserted": 0,
+         "top_passes": 4,
+         "bottom_passes": 2,
+         "cycles": 0
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "bin": 6,
+     "winner": 0,
+     "patterns": [
+      {
+       "ph": 2,
+       "covered_quality": 4303701,
+       "stages": [
+        {
+         "level": 512,
+         "inherited": 0,
+         "placed": 6,
+         "climbs": 0,
+         "moves": 0,
+         "inserted": 6,
+         "shortlist_inserted": 0,
+         "top_passes": 0,
+         "bottom_passes": 0,
+         "cycles": 0
+        },
+        {
+         "level": 1024,
+         "inherited": 6,
+         "placed": 6,
+         "climbs": 42,
+         "moves": 77,
+         "inserted": 0,
+         "shortlist_inserted": 0,
+         "top_passes": 4,
+         "bottom_passes": 3,
+         "cycles": 0
+        },
+        {
+         "level": 2048,
+         "inherited": 6,
+         "placed": 6,
+         "climbs": 36,
+         "moves": 35,
+         "inserted": 0,
+         "shortlist_inserted": 0,
+         "top_passes": 4,
+         "bottom_passes": 2,
+         "cycles": 0
+        }
+       ]
+      },
+      {
+       "ph": 1,
+       "covered_quality": 3589677,
+       "stages": [
+        {
+         "level": 512,
+         "inherited": 0,
+         "placed": 7,
+         "climbs": 0,
+         "moves": 0,
+         "inserted": 7,
+         "shortlist_inserted": 0,
+         "top_passes": 0,
+         "bottom_passes": 0,
+         "cycles": 0
+        },
+        {
+         "level": 1024,
+         "inherited": 7,
+         "placed": 7,
+         "climbs": 49,
+         "moves": 107,
+         "inserted": 0,
+         "shortlist_inserted": 0,
+         "top_passes": 4,
+         "bottom_passes": 3,
+         "cycles": 0
+        },
+        {
+         "level": 2048,
+         "inherited": 7,
+         "placed": 7,
+         "climbs": 49,
+         "moves": 206,
+         "inserted": 0,
+         "shortlist_inserted": 0,
+         "top_passes": 4,
+         "bottom_passes": 3,
+         "cycles": 0
+        }
+       ]
+      },
+      {
+       "ph": 3,
+       "covered_quality": 3760635,
+       "stages": [
+        {
+         "level": 512,
+         "inherited": 0,
+         "placed": 9,
+         "climbs": 339,
+         "moves": 1032,
+         "inserted": 9,
+         "shortlist_inserted": 0,
+         "top_passes": 0,
+         "bottom_passes": 0,
+         "cycles": 0
+        },
+        {
+         "level": 1024,
+         "inherited": 9,
+         "placed": 9,
+         "climbs": 54,
+         "moves": 104,
+         "inserted": 0,
+         "shortlist_inserted": 0,
+         "top_passes": 4,
+         "bottom_passes": 2,
+         "cycles": 0
+        },
+        {
+         "level": 2048,
+         "inherited": 9,
+         "placed": 9,
+         "climbs": 63,
+         "moves": 207,
+         "inserted": 0,
+         "shortlist_inserted": 0,
+         "top_passes": 5,
+         "bottom_passes": 2,
+         "cycles": 0
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "bin": 2,
+     "winner": 0,
+     "patterns": [
+      {
+       "ph": 2,
+       "covered_quality": 3727353,
+       "stages": [
+        {
+         "level": 512,
+         "inherited": 0,
+         "placed": 6,
+         "climbs": 0,
+         "moves": 0,
+         "inserted": 6,
+         "shortlist_inserted": 0,
+         "top_passes": 0,
+         "bottom_passes": 0,
+         "cycles": 0
+        },
+        {
+         "level": 1024,
+         "inherited": 6,
+         "placed": 6,
+         "climbs": 48,
+         "moves": 106,
+         "inserted": 0,
+         "shortlist_inserted": 0,
+         "top_passes": 5,
+         "bottom_passes": 3,
+         "cycles": 0
+        },
+        {
+         "level": 2048,
+         "inherited": 6,
+         "placed": 6,
+         "climbs": 54,
+         "moves": 368,
+         "inserted": 0,
+         "shortlist_inserted": 0,
+         "top_passes": 5,
+         "bottom_passes": 4,
+         "cycles": 0
+        }
+       ]
+      },
+      {
+       "ph": 1,
+       "covered_quality": 3470316,
+       "stages": [
+        {
+         "level": 512,
+         "inherited": 0,
+         "placed": 6,
+         "climbs": 0,
+         "moves": 0,
+         "inserted": 6,
+         "shortlist_inserted": 0,
+         "top_passes": 0,
+         "bottom_passes": 0,
+         "cycles": 0
+        },
+        {
+         "level": 1024,
+         "inherited": 6,
+         "placed": 6,
+         "climbs": 30,
+         "moves": 36,
+         "inserted": 0,
+         "shortlist_inserted": 0,
+         "top_passes": 3,
+         "bottom_passes": 2,
+         "cycles": 0
+        },
+        {
+         "level": 2048,
+         "inherited": 6,
+         "placed": 6,
+         "climbs": 30,
+         "moves": 25,
+         "inserted": 0,
+         "shortlist_inserted": 0,
+         "top_passes": 3,
+         "bottom_passes": 2,
+         "cycles": 0
+        }
+       ]
+      },
+      {
+       "ph": 3,
+       "covered_quality": 3301185,
+       "stages": [
+        {
+         "level": 512,
+         "inherited": 0,
+         "placed": 5,
+         "climbs": 125,
+         "moves": 302,
+         "inserted": 5,
+         "shortlist_inserted": 0,
+         "top_passes": 0,
+         "bottom_passes": 0,
+         "cycles": 0
+        },
+        {
+         "level": 1024,
+         "inherited": 5,
+         "placed": 6,
+         "climbs": 63,
+         "moves": 94,
+         "inserted": 1,
+         "shortlist_inserted": 0,
+         "top_passes": 7,
+         "bottom_passes": 4,
+         "cycles": 0
+        },
+        {
+         "level": 2048,
+         "inherited": 6,
+         "placed": 6,
+         "climbs": 48,
+         "moves": 113,
+         "inserted": 0,
+         "shortlist_inserted": 0,
+         "top_passes": 6,
+         "bottom_passes": 2,
+         "cycles": 0
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "bin": 0,
+     "winner": 0,
+     "patterns": [
+      {
+       "ph": 2,
+       "covered_quality": 2607396,
+       "stages": [
+        {
+         "level": 512,
+         "inherited": 0,
+         "placed": 4,
+         "climbs": 0,
+         "moves": 0,
+         "inserted": 4,
+         "shortlist_inserted": 0,
+         "top_passes": 0,
+         "bottom_passes": 0,
+         "cycles": 0
+        },
+        {
+         "level": 1024,
+         "inherited": 4,
+         "placed": 4,
+         "climbs": 24,
+         "moves": 18,
+         "inserted": 0,
+         "shortlist_inserted": 0,
+         "top_passes": 4,
+         "bottom_passes": 2,
+         "cycles": 0
+        },
+        {
+         "level": 2048,
+         "inherited": 4,
+         "placed": 4,
+         "climbs": 24,
+         "moves": 27,
+         "inserted": 0,
+         "shortlist_inserted": 0,
+         "top_passes": 4,
+         "bottom_passes": 2,
+         "cycles": 0
+        }
+       ]
+      },
+      {
+       "ph": 1,
+       "covered_quality": 1821531,
+       "stages": [
+        {
+         "level": 512,
+         "inherited": 0,
+         "placed": 4,
+         "climbs": 0,
+         "moves": 0,
+         "inserted": 4,
+         "shortlist_inserted": 0,
+         "top_passes": 0,
+         "bottom_passes": 0,
+         "cycles": 0
+        },
+        {
+         "level": 1024,
+         "inherited": 4,
+         "placed": 4,
+         "climbs": 24,
+         "moves": 20,
+         "inserted": 0,
+         "shortlist_inserted": 0,
+         "top_passes": 4,
+         "bottom_passes": 2,
+         "cycles": 0
+        },
+        {
+         "level": 2048,
+         "inherited": 4,
+         "placed": 4,
+         "climbs": 24,
+         "moves": 14,
+         "inserted": 0,
+         "shortlist_inserted": 0,
+         "top_passes": 4,
+         "bottom_passes": 2,
+         "cycles": 0
+        }
+       ]
+      },
+      {
+       "ph": 3,
+       "covered_quality": 1822938,
+       "stages": [
+        {
+         "level": 512,
+         "inherited": 0,
+         "placed": 4,
+         "climbs": 38,
+         "moves": 87,
+         "inserted": 4,
+         "shortlist_inserted": 0,
+         "top_passes": 0,
+         "bottom_passes": 0,
+         "cycles": 0
+        },
+        {
+         "level": 1024,
+         "inherited": 4,
+         "placed": 4,
+         "climbs": 24,
+         "moves": 60,
+         "inserted": 0,
+         "shortlist_inserted": 0,
+         "top_passes": 4,
+         "bottom_passes": 2,
+         "cycles": 0
+        },
+        {
+         "level": 2048,
+         "inherited": 4,
+         "placed": 4,
+         "climbs": 24,
+         "moves": 50,
+         "inserted": 0,
+         "shortlist_inserted": 0,
+         "top_passes": 4,
+         "bottom_passes": 2,
+         "cycles": 0
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "bin": 3,
+     "winner": 2,
+     "patterns": [
+      {
+       "ph": 2,
+       "covered_quality": 757914,
+       "stages": [
+        {
+         "level": 512,
+         "inherited": 0,
+         "placed": 2,
+         "climbs": 0,
+         "moves": 0,
+         "inserted": 2,
+         "shortlist_inserted": 0,
+         "top_passes": 0,
+         "bottom_passes": 0,
+         "cycles": 0
+        },
+        {
+         "level": 1024,
+         "inherited": 2,
+         "placed": 2,
+         "climbs": 12,
+         "moves": 278,
+         "inserted": 0,
+         "shortlist_inserted": 0,
+         "top_passes": 4,
+         "bottom_passes": 2,
+         "cycles": 0
+        },
+        {
+         "level": 2048,
+         "inherited": 2,
+         "placed": 2,
+         "climbs": 12,
+         "moves": 553,
+         "inserted": 0,
+         "shortlist_inserted": 0,
+         "top_passes": 4,
+         "bottom_passes": 2,
+         "cycles": 0
+        }
+       ]
+      },
+      {
+       "ph": 1,
+       "covered_quality": 758514,
+       "stages": [
+        {
+         "level": 512,
+         "inherited": 0,
+         "placed": 2,
+         "climbs": 0,
+         "moves": 0,
+         "inserted": 2,
+         "shortlist_inserted": 0,
+         "top_passes": 0,
+         "bottom_passes": 0,
+         "cycles": 0
+        },
+        {
+         "level": 1024,
+         "inherited": 2,
+         "placed": 2,
+         "climbs": 12,
+         "moves": 141,
+         "inserted": 0,
+         "shortlist_inserted": 0,
+         "top_passes": 4,
+         "bottom_passes": 2,
+         "cycles": 0
+        },
+        {
+         "level": 2048,
+         "inherited": 2,
+         "placed": 2,
+         "climbs": 12,
+         "moves": 4,
+         "inserted": 0,
+         "shortlist_inserted": 0,
+         "top_passes": 4,
+         "bottom_passes": 2,
+         "cycles": 0
+        }
+       ]
+      },
+      {
+       "ph": 3,
+       "covered_quality": 758541,
+       "stages": [
+        {
+         "level": 512,
+         "inherited": 0,
+         "placed": 2,
+         "climbs": 8,
+         "moves": 3,
+         "inserted": 2,
+         "shortlist_inserted": 0,
+         "top_passes": 0,
+         "bottom_passes": 0,
+         "cycles": 0
+        },
+        {
+         "level": 1024,
+         "inherited": 2,
+         "placed": 2,
+         "climbs": 12,
+         "moves": 165,
+         "inserted": 0,
+         "shortlist_inserted": 0,
+         "top_passes": 4,
+         "bottom_passes": 2,
+         "cycles": 0
+        },
+        {
+         "level": 2048,
+         "inherited": 2,
+         "placed": 2,
+         "climbs": 14,
+         "moves": 13,
+         "inserted": 0,
+         "shortlist_inserted": 0,
+         "top_passes": 4,
+         "bottom_passes": 3,
+         "cycles": 0
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "order": [
+    10,
+    4,
+    11,
+    3,
+    0,
+    1,
+    2,
+    5,
+    7,
+    9,
+    6,
+    8
+   ],
+   "unplaced": 0,
+   "raster_cost": 37678646,
+   "unused_quality": 58776271,
+   "hides": 6,
+   "history": [
+    {
+     "bin": 10,
+     "winner": 0,
+     "patterns": [
+      {
+       "ph": 2,
+       "covered_quality": 4053384,
+       "stages": [
+        {
+         "level": 512,
+         "inherited": 0,
+         "placed": 7,
+         "climbs": 0,
+         "moves": 0,
+         "inserted": 7,
+         "shortlist_inserted": 0,
+         "top_passes": 0,
+         "bottom_passes": 0,
+         "cycles": 0
+        },
+        {
+         "level": 1024,
+         "inherited": 7,
+         "placed": 8,
+         "climbs": 56,
+         "moves": 92,
+         "inserted": 1,
+         "shortlist_inserted": 0,
+         "top_passes": 4,
+         "bottom_passes": 3,
+         "cycles": 0
+        },
+        {
+         "level": 2048,
+         "inherited": 8,
+         "placed": 8,
+         "climbs": 56,
+         "moves": 114,
+         "inserted": 0,
+         "shortlist_inserted": 0,
+         "top_passes": 4,
+         "bottom_passes": 3,
+         "cycles": 0
+        }
+       ]
+      },
+      {
+       "ph": 1,
+       "covered_quality": 3808620,
+       "stages": [
+        {
+         "level": 512,
+         "inherited": 0,
+         "placed": 11,
+         "climbs": 0,
+         "moves": 0,
+         "inserted": 11,
+         "shortlist_inserted": 0,
+         "top_passes": 0,
+         "bottom_passes": 0,
+         "cycles": 0
+        },
+        {
+         "level": 1024,
+         "inherited": 11,
+         "placed": 11,
+         "climbs": 88,
+         "moves": 229,
+         "inserted": 0,
+         "shortlist_inserted": 0,
+         "top_passes": 5,
+         "bottom_passes": 3,
+         "cycles": 0
+        },
+        {
+         "level": 2048,
+         "inherited": 11,
+         "placed": 11,
+         "climbs": 66,
+         "moves": 282,
+         "inserted": 0,
+         "shortlist_inserted": 0,
+         "top_passes": 4,
+         "bottom_passes": 2,
+         "cycles": 0
+        }
+       ]
+      },
+      {
+       "ph": 3,
+       "covered_quality": 3673197,
+       "stages": [
+        {
+         "level": 512,
+         "inherited": 0,
+         "placed": 12,
+         "climbs": 742,
+         "moves": 1487,
+         "inserted": 12,
+         "shortlist_inserted": 0,
+         "top_passes": 0,
+         "bottom_passes": 0,
+         "cycles": 0
+        },
+        {
+         "level": 1024,
+         "inherited": 12,
+         "placed": 12,
+         "climbs": 72,
+         "moves": 165,
+         "inserted": 0,
+         "shortlist_inserted": 0,
+         "top_passes": 4,
+         "bottom_passes": 2,
+         "cycles": 0
+        },
+        {
+         "level": 2048,
+         "inherited": 12,
+         "placed": 12,
+         "climbs": 72,
+         "moves": 299,
+         "inserted": 0,
+         "shortlist_inserted": 0,
+         "top_passes": 4,
+         "bottom_passes": 2,
+         "cycles": 0
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "bin": 4,
+     "winner": 2,
+     "patterns": [
+      {
+       "ph": 2,
+       "covered_quality": 2897334,
+       "stages": [
+        {
+         "level": 512,
+         "inherited": 0,
+         "placed": 3,
+         "climbs": 0,
+         "moves": 0,
+         "inserted": 3,
+         "shortlist_inserted": 0,
+         "top_passes": 0,
+         "bottom_passes": 0,
+         "cycles": 0
+        },
+        {
+         "level": 1024,
+         "inherited": 3,
+         "placed": 3,
+         "climbs": 18,
+         "moves": 14,
+         "inserted": 0,
+         "shortlist_inserted": 0,
+         "top_passes": 4,
+         "bottom_passes": 2,
+         "cycles": 0
+        },
+        {
+         "level": 2048,
+         "inherited": 3,
+         "placed": 3,
+         "climbs": 18,
+         "moves": 28,
+         "inserted": 0,
+         "shortlist_inserted": 0,
+         "top_passes": 4,
+         "bottom_passes": 2,
+         "cycles": 0
+        }
+       ]
+      },
+      {
+       "ph": 1,
+       "covered_quality": 3009897,
+       "stages": [
+        {
+         "level": 512,
+         "inherited": 0,
+         "placed": 4,
+         "climbs": 0,
+         "moves": 0,
+         "inserted": 4,
+         "shortlist_inserted": 0,
+         "top_passes": 0,
+         "bottom_passes": 0,
+         "cycles": 0
+        },
+        {
+         "level": 1024,
+         "inherited": 4,
+         "placed": 4,
+         "climbs": 24,
+         "moves": 63,
+         "inserted": 0,
+         "shortlist_inserted": 0,
+         "top_passes": 4,
+         "bottom_passes": 2,
+         "cycles": 0
+        },
+        {
+         "level": 2048,
+         "inherited": 4,
+         "placed": 4,
+         "climbs": 24,
+         "moves": 58,
+         "inserted": 0,
+         "shortlist_inserted": 0,
+         "top_passes": 4,
+         "bottom_passes": 2,
+         "cycles": 0
+        }
+       ]
+      },
+      {
+       "ph": 3,
+       "covered_quality": 3013392,
+       "stages": [
+        {
+         "level": 512,
+         "inherited": 0,
+         "placed": 7,
+         "climbs": 332,
+         "moves": 430,
+         "inserted": 7,
+         "shortlist_inserted": 0,
+         "top_passes": 0,
+         "bottom_passes": 0,
+         "cycles": 0
+        },
+        {
+         "level": 1024,
+         "inherited": 7,
+         "placed": 7,
+         "climbs": 35,
+         "moves": 21,
+         "inserted": 0,
+         "shortlist_inserted": 0,
+         "top_passes": 3,
+         "bottom_passes": 2,
+         "cycles": 0
+        },
+        {
+         "level": 2048,
+         "inherited": 7,
+         "placed": 7,
+         "climbs": 28,
+         "moves": 12,
+         "inserted": 0,
+         "shortlist_inserted": 0,
+         "top_passes": 3,
+         "bottom_passes": 1,
+         "cycles": 0
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "bin": 11,
+     "winner": 1,
+     "patterns": [
+      {
+       "ph": 2,
+       "covered_quality": 3823881,
+       "stages": [
+        {
+         "level": 512,
+         "inherited": 0,
+         "placed": 5,
+         "climbs": 0,
+         "moves": 0,
+         "inserted": 5,
+         "shortlist_inserted": 0,
+         "top_passes": 0,
+         "bottom_passes": 0,
+         "cycles": 0
+        },
+        {
+         "level": 1024,
+         "inherited": 5,
+         "placed": 5,
+         "climbs": 30,
+         "moves": 54,
+         "inserted": 0,
+         "shortlist_inserted": 0,
+         "top_passes": 4,
+         "bottom_passes": 2,
+         "cycles": 0
+        },
+        {
+         "level": 2048,
+         "inherited": 5,
+         "placed": 5,
+         "climbs": 30,
+         "moves": 63,
+         "inserted": 0,
+         "shortlist_inserted": 0,
+         "top_passes": 4,
+         "bottom_passes": 2,
+         "cycles": 0
+        }
+       ]
+      },
+      {
+       "ph": 1,
+       "covered_quality": 4075164,
+       "stages": [
+        {
+         "level": 512,
+         "inherited": 0,
+         "placed": 7,
+         "climbs": 0,
+         "moves": 0,
+         "inserted": 7,
+         "shortlist_inserted": 0,
+         "top_passes": 0,
+         "bottom_passes": 0,
+         "cycles": 0
+        },
+        {
+         "level": 1024,
+         "inherited": 7,
+         "placed": 7,
+         "climbs": 42,
+         "moves": 100,
+         "inserted": 0,
+         "shortlist_inserted": 0,
+         "top_passes": 4,
+         "bottom_passes": 2,
+         "cycles": 0
+        },
+        {
+         "level": 2048,
+         "inherited": 7,
+         "placed": 7,
+         "climbs": 42,
+         "moves": 84,
+         "inserted": 0,
+         "shortlist_inserted": 0,
+         "top_passes": 4,
+         "bottom_passes": 2,
+         "cycles": 0
+        }
+       ]
+      },
+      {
+       "ph": 3,
+       "covered_quality": 3926097,
+       "stages": [
+        {
+         "level": 512,
+         "inherited": 0,
+         "placed": 10,
+         "climbs": 351,
+         "moves": 412,
+         "inserted": 10,
+         "shortlist_inserted": 0,
+         "top_passes": 0,
+         "bottom_passes": 0,
+         "cycles": 0
+        },
+        {
+         "level": 1024,
+         "inherited": 10,
+         "placed": 10,
+         "climbs": 60,
+         "moves": 88,
+         "inserted": 0,
+         "shortlist_inserted": 0,
+         "top_passes": 4,
+         "bottom_passes": 2,
+         "cycles": 0
+        },
+        {
+         "level": 2048,
+         "inherited": 10,
+         "placed": 10,
+         "climbs": 60,
+         "moves": 199,
+         "inserted": 0,
+         "shortlist_inserted": 0,
+         "top_passes": 4,
+         "bottom_passes": 2,
+         "cycles": 0
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "bin": 3,
+     "winner": 0,
+     "patterns": [
+      {
+       "ph": 2,
+       "covered_quality": 3785937,
+       "stages": [
+        {
+         "level": 512,
+         "inherited": 0,
+         "placed": 6,
+         "climbs": 0,
+         "moves": 0,
+         "inserted": 6,
+         "shortlist_inserted": 0,
+         "top_passes": 0,
+         "bottom_passes": 0,
+         "cycles": 0
+        },
+        {
+         "level": 1024,
+         "inherited": 6,
+         "placed": 6,
+         "climbs": 78,
+         "moves": 173,
+         "inserted": 0,
+         "shortlist_inserted": 0,
+         "top_passes": 4,
+         "bottom_passes": 9,
+         "cycles": 0
+        },
+        {
+         "level": 2048,
+         "inherited": 6,
+         "placed": 6,
+         "climbs": 30,
+         "moves": 20,
+         "inserted": 0,
+         "shortlist_inserted": 0,
+         "top_passes": 3,
+         "bottom_passes": 2,
+         "cycles": 0
+        }
+       ]
+      },
+      {
+       "ph": 1,
+       "covered_quality": 3666093,
+       "stages": [
+        {
+         "level": 512,
+         "inherited": 0,
+         "placed": 5,
+         "climbs": 0,
+         "moves": 0,
+         "inserted": 5,
+         "shortlist_inserted": 0,
+         "top_passes": 0,
+         "bottom_passes": 0,
+         "cycles": 0
+        },
+        {
+         "level": 1024,
+         "inherited": 5,
+         "placed": 5,
+         "climbs": 30,
+         "moves": 155,
+         "inserted": 0,
+         "shortlist_inserted": 0,
+         "top_passes": 4,
+         "bottom_passes": 2,
+         "cycles": 0
+        },
+        {
+         "level": 2048,
+         "inherited": 5,
+         "placed": 5,
+         "climbs": 30,
+         "moves": 23,
+         "inserted": 0,
+         "shortlist_inserted": 0,
+         "top_passes": 4,
+         "bottom_passes": 2,
+         "cycles": 0
+        }
+       ]
+      },
+      {
+       "ph": 3,
+       "covered_quality": 3225267,
+       "stages": [
+        {
+         "level": 512,
+         "inherited": 0,
+         "placed": 7,
+         "climbs": 189,
+         "moves": 416,
+         "inserted": 7,
+         "shortlist_inserted": 0,
+         "top_passes": 0,
+         "bottom_passes": 0,
+         "cycles": 0
+        },
+        {
+         "level": 1024,
+         "inherited": 7,
+         "placed": 7,
+         "climbs": 42,
+         "moves": 94,
+         "inserted": 0,
+         "shortlist_inserted": 0,
+         "top_passes": 4,
+         "bottom_passes": 2,
+         "cycles": 0
+        },
+        {
+         "level": 2048,
+         "inherited": 7,
+         "placed": 7,
+         "climbs": 42,
+         "moves": 22,
+         "inserted": 0,
+         "shortlist_inserted": 0,
+         "top_passes": 4,
+         "bottom_passes": 2,
+         "cycles": 0
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "bin": 0,
+     "winner": 1,
+     "patterns": [
+      {
+       "ph": 2,
+       "covered_quality": 2079321,
+       "stages": [
+        {
+         "level": 512,
+         "inherited": 0,
+         "placed": 4,
+         "climbs": 0,
+         "moves": 0,
+         "inserted": 4,
+         "shortlist_inserted": 0,
+         "top_passes": 0,
+         "bottom_passes": 0,
+         "cycles": 0
+        },
+        {
+         "level": 1024,
+         "inherited": 4,
+         "placed": 4,
+         "climbs": 24,
+         "moves": 64,
+         "inserted": 0,
+         "shortlist_inserted": 0,
+         "top_passes": 4,
+         "bottom_passes": 2,
+         "cycles": 0
+        },
+        {
+         "level": 2048,
+         "inherited": 4,
+         "placed": 4,
+         "climbs": 24,
+         "moves": 97,
+         "inserted": 0,
+         "shortlist_inserted": 0,
+         "top_passes": 4,
+         "bottom_passes": 2,
+         "cycles": 0
+        }
+       ]
+      },
+      {
+       "ph": 1,
+       "covered_quality": 2596299,
+       "stages": [
+        {
+         "level": 512,
+         "inherited": 0,
+         "placed": 4,
+         "climbs": 0,
+         "moves": 0,
+         "inserted": 4,
+         "shortlist_inserted": 0,
+         "top_passes": 0,
+         "bottom_passes": 0,
+         "cycles": 0
+        },
+        {
+         "level": 1024,
+         "inherited": 4,
+         "placed": 4,
+         "climbs": 24,
+         "moves": 37,
+         "inserted": 0,
+         "shortlist_inserted": 0,
+         "top_passes": 4,
+         "bottom_passes": 2,
+         "cycles": 0
+        },
+        {
+         "level": 2048,
+         "inherited": 4,
+         "placed": 4,
+         "climbs": 24,
+         "moves": 43,
+         "inserted": 0,
+         "shortlist_inserted": 0,
+         "top_passes": 4,
+         "bottom_passes": 2,
+         "cycles": 0
+        }
+       ]
+      },
+      {
+       "ph": 3,
+       "covered_quality": 2079795,
+       "stages": [
+        {
+         "level": 512,
+         "inherited": 0,
+         "placed": 4,
+         "climbs": 49,
+         "moves": 143,
+         "inserted": 4,
+         "shortlist_inserted": 0,
+         "top_passes": 0,
+         "bottom_passes": 0,
+         "cycles": 0
+        },
+        {
+         "level": 1024,
+         "inherited": 4,
+         "placed": 4,
+         "climbs": 20,
+         "moves": 30,
+         "inserted": 0,
+         "shortlist_inserted": 0,
+         "top_passes": 3,
+         "bottom_passes": 2,
+         "cycles": 0
+        },
+        {
+         "level": 2048,
+         "inherited": 4,
+         "placed": 4,
+         "climbs": 16,
+         "moves": 5,
+         "inserted": 0,
+         "shortlist_inserted": 0,
+         "top_passes": 3,
+         "bottom_passes": 1,
+         "cycles": 0
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "bin": 1,
+     "winner": 2,
+     "patterns": [
+      {
+       "ph": 2,
+       "covered_quality": 1270449,
+       "stages": [
+        {
+         "level": 512,
+         "inherited": 0,
+         "placed": 2,
+         "climbs": 0,
+         "moves": 0,
+         "inserted": 2,
+         "shortlist_inserted": 0,
+         "top_passes": 0,
+         "bottom_passes": 0,
+         "cycles": 0
+        },
+        {
+         "level": 1024,
+         "inherited": 2,
+         "placed": 2,
+         "climbs": 12,
+         "moves": 15,
+         "inserted": 0,
+         "shortlist_inserted": 0,
+         "top_passes": 4,
+         "bottom_passes": 2,
+         "cycles": 0
+        },
+        {
+         "level": 2048,
+         "inherited": 2,
+         "placed": 2,
+         "climbs": 12,
+         "moves": 50,
+         "inserted": 0,
+         "shortlist_inserted": 0,
+         "top_passes": 4,
+         "bottom_passes": 2,
+         "cycles": 0
+        }
+       ]
+      },
+      {
+       "ph": 1,
+       "covered_quality": 1270440,
+       "stages": [
+        {
+         "level": 512,
+         "inherited": 0,
+         "placed": 2,
+         "climbs": 0,
+         "moves": 0,
+         "inserted": 2,
+         "shortlist_inserted": 0,
+         "top_passes": 0,
+         "bottom_passes": 0,
+         "cycles": 0
+        },
+        {
+         "level": 1024,
+         "inherited": 2,
+         "placed": 2,
+         "climbs": 14,
+         "moves": 24,
+         "inserted": 0,
+         "shortlist_inserted": 0,
+         "top_passes": 4,
+         "bottom_passes": 3,
+         "cycles": 0
+        },
+        {
+         "level": 2048,
+         "inherited": 2,
+         "placed": 2,
+         "climbs": 12,
+         "moves": 30,
+         "inserted": 0,
+         "shortlist_inserted": 0,
+         "top_passes": 4,
+         "bottom_passes": 2,
+         "cycles": 0
+        }
+       ]
+      },
+      {
+       "ph": 3,
+       "covered_quality": 1270695,
+       "stages": [
+        {
+         "level": 512,
+         "inherited": 0,
+         "placed": 2,
+         "climbs": 8,
+         "moves": 34,
+         "inserted": 2,
+         "shortlist_inserted": 0,
+         "top_passes": 0,
+         "bottom_passes": 0,
+         "cycles": 0
+        },
+        {
+         "level": 1024,
+         "inherited": 2,
+         "placed": 2,
+         "climbs": 12,
+         "moves": 10,
+         "inserted": 0,
+         "shortlist_inserted": 0,
+         "top_passes": 4,
+         "bottom_passes": 2,
+         "cycles": 0
+        },
+        {
+         "level": 2048,
+         "inherited": 2,
+         "placed": 2,
+         "climbs": 12,
+         "moves": 12,
+         "inserted": 0,
+         "shortlist_inserted": 0,
+         "top_passes": 4,
+         "bottom_passes": 2,
+         "cycles": 0
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

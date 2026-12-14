@@ -1,0 +1,3 @@
+-r requirements-leather.txt
+# Bundled C++17 compiler for Windows and hosts without c++.
+ziglang==0.13.0
