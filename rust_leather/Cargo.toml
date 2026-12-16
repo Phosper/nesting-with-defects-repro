@@ -1,0 +1,12 @@
+[package]
+name = "hide-search"
+edition = "2024"
+version = "0.1.0"
+publish = false
+
+[dependencies]
+jagua-rs = {path="../.cache/jagua-rs/jagua-rs",features=["bpp"]}
+lbf = {path="../.cache/jagua-rs/lbf"}
+rand = "0.10"
+serde_json = "1"
+anyhow = "1"

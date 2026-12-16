@@ -1,0 +1,12 @@
+{
+ "sha256": "898c014d2680600fb2739edf2526249aa8fa35178d558477bc5862b49a85c526",
+ "jobs": 6,
+ "argv": [
+  "rust_leather/run.py",
+  "--output",
+  ".cache/leather_5min",
+  "--jobs",
+  "6"
+ ],
+ "jagua": "95ed1800e67793b18fd37b40468cb9eeab8a7588"
+}

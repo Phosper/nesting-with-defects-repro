@@ -1,0 +1,36 @@
+0.77s round 1 placed 261 util 71.1878% densest 73.43%
+2.25s round 17 placed 262 util 68.7463% densest 68.86%
+2.31s round 18 placed 265 util 68.0968% densest 68.86%
+8.01s round 88 placed 267 util 69.8911% densest 70.23%
+9.05s round 104 placed 267 util 69.8911% densest 70.27%
+10.79s round 129 placed 267 util 69.8911% densest 70.49%
+14.60s round 178 placed 267 util 69.8911% densest 70.50%
+21.38s round 265 placed 267 util 69.8911% densest 71.03%
+22.19s round 278 placed 268 util 70.7815% densest 71.03%
+checkpoint 30.04s round 371 accepted 85 best Score(268, Reverse(2), 0.7078154539381353, 0.710276131198014)
+40.06s round 501 placed 268 util 70.7815% densest 71.29%
+checkpoint 60.14s round 742 accepted 179 best Score(268, Reverse(2), 0.7078154539381353, 0.7129332036458205)
+66.83s round 832 placed 268 util 71.0525% densest 71.07%
+71.90s round 896 placed 268 util 71.0525% densest 71.29%
+85.59s round 1075 placed 268 util 71.0525% densest 71.56%
+checkpoint 90.09s round 1132 accepted 273 best Score(268, Reverse(2), 0.710524553226512, 0.7155902760936269)
+120.07s round 1468 placed 268 util 71.2964% densest 71.56%
+checkpoint 120.07s round 1468 accepted 342 best Score(268, Reverse(2), 0.7129638795316843, 0.7155902760936269)
+127.40s round 1543 placed 268 util 71.2964% densest 71.74%
+128.48s round 1558 placed 268 util 71.2964% densest 71.96%
+130.07s round 1579 placed 268 util 71.2964% densest 72.40%
+132.54s round 1611 placed 268 util 71.7953% densest 72.40%
+132.70s round 1613 placed 268 util 71.7977% densest 72.40%
+138.70s round 1686 placed 268 util 71.8112% densest 72.40%
+checkpoint 150.02s round 1814 accepted 424 best Score(268, Reverse(2), 0.7181123051252332, 0.724029886762361)
+157.96s round 1904 placed 268 util 72.0552% densest 72.40%
+158.33s round 1909 placed 268 util 72.0552% densest 72.62%
+checkpoint 180.02s round 2199 accepted 510 best Score(268, Reverse(2), 0.7205516314304055, 0.726237989701394)
+186.27s round 2275 placed 269 util 71.4011% densest 72.23%
+187.07s round 2285 placed 269 util 71.4011% densest 72.50%
+201.60s round 2451 placed 270 util 70.7335% densest 71.97%
+checkpoint 210.01s round 2572 accepted 585 best Score(270, Reverse(2), 0.7073347065632536, 0.7197057665893383)
+215.40s round 2657 placed 270 util 70.9909% densest 71.74%
+checkpoint 240.02s round 2999 accepted 682 best Score(270, Reverse(2), 0.709908919360028, 0.7174063847921544)
+265.64s round 3340 placed 270 util 70.9909% densest 72.27%
+checkpoint 270.07s round 3396 accepted 764 best Score(270, Reverse(2), 0.709908919360028, 0.7227205296877672)

@@ -1,0 +1,9 @@
+{
+  "budget": 300.0,
+  "mode": "C",
+  "padding": 0.08,
+  "samples_lbf": 5000,
+  "seed": 3407,
+  "test": 11,
+  "test11_grade4_whole_item": true
+}

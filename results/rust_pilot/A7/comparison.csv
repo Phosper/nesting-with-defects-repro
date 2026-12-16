@@ -1,0 +1,2 @@
+test,requested,placed,unplaced,hides,util1_pct,util0_pct,paper_unplaced,paper_hides,paper_util1_pct,paper_util0_pct,step50_unplaced,step50_hides,step50_util1_pct,added_at_512,added_at_1024,added_at_2048,ph3_moves,cycle_stops,orders,seconds,layout,figure
+7,280,276,4,2,77.10571,78.568879,22,2,75.6,80.1,12,2,72.041674,247,19,10,19835,0,2,22.290474699999322,test7.json,test7.png

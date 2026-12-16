@@ -1,0 +1,26 @@
+{
+ "argv": [
+  "rust_leather/run_transfer.py",
+  "--features",
+  ".cache/transfer_features",
+  "--output",
+  "results/teacher_pilot",
+  "--jobs",
+  "8",
+  "--budget",
+  "300"
+ ],
+ "hashes": {
+  "F7.json": "a102f4da9c3940c26290fad68d3dcf348eaa8a2421489afc965653c8072f14fd",
+  "F11.json": "3a50d44d7482811bef55b4fc002eae8f7388d2e91f4997cc47bb6e8d27672d42",
+  "G7.json": "913d4a39a9eb1d5c093b58b4dd2b3fb5b98e36c791a894a3e594ad7431fa7477",
+  "G11.json": "79af55f710992551d711cff10c59f2e97f5a28b93e1a40ddc325f36b2941e2b5",
+  "H7.json": "83a4f0c2ddd95cb5af11fdbc6e4f5b9ae2fcb4d1ee81dff1d4b691049ac0a73d",
+  "H11.json": "648d74997126ed1d54dc754bf472378e28fc9781787b5ea5889717d56bd6d02e",
+  "I7.json": "e001216c2ed9b18026c2747e0465f6f03df2b5585ffb032991df3058fe88ef6e",
+  "I11.json": "dbd1b409899ff9a8c4078879762e873f058089b838ef623e4a1eaa587c796f6c",
+  "transfer.rs": "888820492d46671dceea55a9579be51d8a48fd3002107f7611918955d720f174",
+  "learn.py": "f80785e1f7254e78b90b13477c12078936c78fd363a886b6883923eaf8fd54d7",
+  "transfer.exe": "cf673551955d2bcb7632a3d0b1ce60fe36080f541912f1ec03fdc5c9901c7b41"
+ }
+}

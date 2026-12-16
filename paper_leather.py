@@ -141,7 +141,7 @@ class Solver:
         self.cache[key] = result, value, log
         return self.cache[key]
 
-    def solve(self, verbose=False):
+    def solve(self, verbose=False, on_trial=None):
         priority = self.costs.copy()
         rng = Random(self.cfg.seed)
         seen = set()
@@ -182,6 +182,8 @@ class Solver:
                     "history": logs,
                 }
             )
+            if on_trial is not None:
+                on_trial(trials[-1], layouts, best[1])
             if verbose:
                 print(
                     self.data["name"],

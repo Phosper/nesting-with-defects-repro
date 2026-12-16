@@ -1,0 +1,32 @@
+{
+ "highest_area_first": {
+  "placed": 267,
+  "net_pct": 71.53006785671253,
+  "missing": [
+   9,
+   0,
+   4,
+   0
+  ]
+ },
+ "adjacent_trials": {
+  "placed": 277,
+  "net_pct": 77.73871481036801,
+  "missing": [
+   0,
+   0,
+   3,
+   0
+  ]
+ },
+ "cross_pair": {
+  "placed": 278,
+  "net_pct": 78.3986965882982,
+  "missing": [
+   2,
+   0,
+   0,
+   0
+  ]
+ }
+}
